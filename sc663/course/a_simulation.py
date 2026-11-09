@@ -3,7 +3,10 @@
 Each dataset is written to results/a_parts/ as soon as it finishes; --resume runs only
 the missing ones. A dataset that exceeds --limit seconds is abandoned and recorded.
 
-Reweighted grid: lam / eps >= 0.2 lmax, the limit found by timing in the pilot.
+Reweighted grid: lam / eps >= 0.1 lmax at N = 20 and >= 0.046 lmax at N >= 100, set by
+grid_probe.py (log in results/grid_probe.log). At N = 20 the next value down takes up
+to 90 s per fit, exhausts the iteration budget in 2 of 8 settings, and has no refit in
+any of the 8, so the BIC rule could not select it.
 """
 import argparse
 import json
@@ -25,7 +28,7 @@ NS = (20, 100, 400)
 SEEDS = range(20)
 EPSS = (1e-3, 1e-2)
 RW_FRACS = tuple(np.logspace(0.0, -5.0, 16))        # descending
-LAM_OVER_EPS_MIN = 0.2
+LAM_OVER_EPS_MIN = {20: 0.09, 100: 0.04, 400: 0.04}  # below 0.1 and 0.0464, to absorb round-off
 PARTS = os.path.join(RESULTS, "a_parts")
 
 
@@ -37,8 +40,8 @@ def _alarm(*_):
     raise TooLong
 
 
-def rw_grid(eps):
-    return tuple(f for f in RW_FRACS if f / eps >= LAM_OVER_EPS_MIN)
+def rw_grid(eps, N):
+    return tuple(f for f in RW_FRACS if f / eps >= LAM_OVER_EPS_MIN[N])
 
 
 def part_path(net, method, N, seed):
@@ -135,7 +138,7 @@ def rw_part(key, X, S, Q0, true, iu, path, cv_paths, splits, i_bic, i_cv, tm):
     rows = []
     t_full, t_cv = 0.0, 0.0
     for eps in EPSS:
-        grid = rw_grid(eps)
+        grid = rw_grid(eps, N)
         t = time.perf_counter()
         bic_rows = []
         for i, f in enumerate(grid):
