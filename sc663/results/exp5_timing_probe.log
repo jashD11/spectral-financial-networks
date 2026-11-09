@@ -1,0 +1,42 @@
+plain frac=1 t=0.30s admm_iters=1561 conv=True edges=1 bic=-555.5
+plain frac=0.7562 t=0.31s admm_iters=1561 conv=True edges=3 bic=-558.0
+plain frac=0.5719 t=0.31s admm_iters=1561 conv=True edges=19 bic=-535.0
+plain frac=0.4324 t=0.31s admm_iters=1561 conv=True edges=45 bic=-510.8
+plain frac=0.327 t=0.26s admm_iters=1561 conv=True edges=84 bic=-463.8
+plain frac=0.2473 t=0.28s admm_iters=1568 conv=True edges=144 bic=-371.5
+plain frac=0.187 t=0.30s admm_iters=1719 conv=True edges=214 bic=-262.9
+plain frac=0.1414 t=0.37s admm_iters=2065 conv=True edges=280 bic=-162.9
+plain frac=0.1069 t=0.48s admm_iters=2707 conv=True edges=331 bic=-110.3
+plain frac=0.08087 t=0.64s admm_iters=3702 conv=True edges=397 bic=-13.9
+plain frac=0.06116 t=0.91s admm_iters=5330 conv=True edges=445 bic=28.4
+plain frac=0.04625 t=1.36s admm_iters=7946 conv=True edges=478 bic=26.9
+plain frac=0.03497 t=2.12s admm_iters=12149 conv=True edges=500 bic=-8.8
+plain frac=0.02645 t=3.24s admm_iters=18856 conv=True edges=526 bic=-33.7
+plain frac=0.02 t=5.03s admm_iters=29337 conv=True edges=548 bic=-72.4
+plain total 16.2s; BIC picks frac=0.7562
+eps=0.001 frac=1 t=0.02s mm=2 mm_conv=True admm_total=116 admm_max=115 admm_nonconv=0 edges=0 bic=-558.4
+eps=0.001 frac=0.4642 t=0.04s mm=3 mm_conv=True admm_total=191 admm_max=119 admm_nonconv=0 edges=0 bic=-558.4
+eps=0.001 frac=0.2154 t=0.72s mm=7 mm_conv=True admm_total=3518 admm_max=1032 admm_nonconv=0 edges=2 bic=-580.5
+eps=0.001 frac=0.1 t=0.69s mm=6 mm_conv=True admm_total=3393 admm_max=1257 admm_nonconv=0 edges=3 bic=-586.8
+eps=0.001 frac=0.04642 t=0.62s mm=5 mm_conv=True admm_total=3042 admm_max=1324 admm_nonconv=0 edges=3 bic=-586.9
+eps=0.001 frac=0.02154 t=0.58s mm=4 mm_conv=True admm_total=2841 admm_max=1247 admm_nonconv=0 edges=3 bic=-586.9
+eps=0.001 frac=0.01 t=0.54s mm=4 mm_conv=True admm_total=2657 admm_max=1397 admm_nonconv=0 edges=3 bic=-586.9
+eps=0.001 frac=0.004642 t=0.51s mm=3 mm_conv=True admm_total=2473 admm_max=1489 admm_nonconv=0 edges=3 bic=-586.9
+eps=0.001 frac=0.002154 t=0.47s mm=3 mm_conv=True admm_total=2315 admm_max=1536 admm_nonconv=0 edges=3 bic=-586.9
+eps=0.001 frac=0.001 t=0.44s mm=3 mm_conv=True admm_total=2157 admm_max=1558 admm_nonconv=0 edges=3 bic=-586.9
+eps=0.001 frac=0.0004642 t=1.08s mm=5 mm_conv=True admm_total=5808 admm_max=2409 admm_nonconv=0 edges=42 bic=-639.8
+eps=0.001 frac=0.0002154 t=9.27s mm=7 mm_conv=True admm_total=53979 admm_max=16898 admm_nonconv=0 edges=221 bic=-646.2
+eps=0.001 frac=0.0001 ABANDONED after 100s; skipping smaller
+eps=0.001 total 115.0s
+eps=0.01 frac=1 t=0.03s mm=2 mm_conv=True admm_total=116 admm_max=115 admm_nonconv=0 edges=0 bic=-558.4
+eps=0.01 frac=0.4642 t=0.05s mm=3 mm_conv=True admm_total=195 admm_max=119 admm_nonconv=0 edges=0 bic=-558.4
+eps=0.01 frac=0.2154 t=0.74s mm=7 mm_conv=True admm_total=3512 admm_max=1031 admm_nonconv=0 edges=2 bic=-580.5
+eps=0.01 frac=0.1 t=0.73s mm=6 mm_conv=True admm_total=3366 admm_max=1258 admm_nonconv=0 edges=3 bic=-586.8
+eps=0.01 frac=0.04642 t=0.68s mm=5 mm_conv=True admm_total=3037 admm_max=1322 admm_nonconv=0 edges=3 bic=-586.9
+eps=0.01 frac=0.02154 t=0.87s mm=4 mm_conv=True admm_total=2837 admm_max=1243 admm_nonconv=0 edges=3 bic=-586.9
+eps=0.01 frac=0.01 t=0.56s mm=4 mm_conv=True admm_total=2652 admm_max=1400 admm_nonconv=0 edges=3 bic=-586.9
+eps=0.01 frac=0.004642 t=1.34s mm=7 mm_conv=True admm_total=6965 admm_max=2344 admm_nonconv=0 edges=42 bic=-639.8
+eps=0.01 frac=0.002154 t=13.81s mm=10 mm_conv=True admm_total=79350 admm_max=16078 admm_nonconv=0 edges=210 bic=-690.2
+eps=0.01 frac=0.001 ABANDONED after 100s; skipping smaller
+eps=0.01 total 118.8s
+ALL DONE 250.1s

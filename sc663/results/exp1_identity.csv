@@ -1,0 +1,4 @@
+beta,max_abs_w_diff,edges_a,edges_b,support_mismatch,success_a,success_b,nit_a,nit_b
+1.0,1.022749593349026e-14,1547,1547,0,True,True,71,71
+10.0,2.0906323547342787e-11,4059,4059,0,True,True,53,53
+30.0,6.047009681181548e-12,4656,4656,0,True,True,35,35

@@ -1,0 +1,48 @@
+{
+ "p": 40,
+ "N": 400,
+ "seed": 0,
+ "lam": 0.025899032047248097,
+ "lam_over_lmax": 0.2,
+ "S_equals_sklearn_empirical": true,
+ "admm default (tol 1e-4, 1000 iters)": {
+  "diag_resid": 0.002793931660288934,
+  "diag_resid_if_penalised": 0.025898969512270567,
+  "off_active_viol": 0.0002692823101340669,
+  "off_zero_viol": 0.0,
+  "objective": -26.3064009185527,
+  "edges": 71
+ },
+ "admm study setting (tol 1e-6, 50000 iters)": {
+  "diag_resid": 3.747128220372986e-05,
+  "diag_resid_if_penalised": 0.025899032041707695,
+  "off_active_viol": 3.65419517857693e-06,
+  "off_zero_viol": 0.0,
+  "objective": -26.30721147294829,
+  "edges": 71
+ },
+ "admm tight (tol 1e-8, 200000 iters)": {
+  "diag_resid": 3.9043328518839626e-07,
+  "diag_resid_if_penalised": 0.02589903204724532,
+  "off_active_viol": 3.8035686229093146e-08,
+  "off_zero_viol": 0.0,
+  "objective": -26.307211567497173,
+  "edges": 71
+ },
+ "sklearn default (tol 1e-4, enet 1e-4)": {
+  "diag_resid": 1.5493530895471785e-06,
+  "diag_resid_if_penalised": 0.0258990502372881,
+  "off_active_viol": 9.455977542146415e-06,
+  "off_zero_viol": 0.0,
+  "objective": -26.30721155991924,
+  "edges": 71
+ },
+ "sklearn tight (tol 1e-10, enet 1e-10)": {
+  "diag_resid": 4.287570298799892e-12,
+  "diag_resid_if_penalised": 0.025899032051535667,
+  "off_active_viol": 6.8481609272197375e-12,
+  "off_zero_viol": 0.0,
+  "objective": -26.307211567506762,
+  "edges": 71
+ }
+}

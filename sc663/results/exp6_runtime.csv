@@ -1,0 +1,13 @@
+solver,p,data,repeats,median_s,min_s,max_s,inner_solves,all_success,converged
+"Problem 1, beta = 0 (start of MM)",40,"simulated, N = 100",3,0.04644270800054073,0.045878165983594954,0.04867412499152124,1,True,True
+"Log-sum MM on Problem 1 (lam 0.01, eps 0.01)",40,"simulated, N = 100",3,0.8974421659950167,0.8874167089816183,0.9003242920152843,25,True,True
+"ADMM graphical lasso, per-entry weights",40,"simulated, N = 100",3,0.1777152920840308,0.1772882080404088,0.17797520908061415,925,,True
+"ADMM graphical lasso, no weights",40,"simulated, N = 100",3,0.1806885830592364,0.1805136250331998,0.1840974580263719,930,,True
+"Reweighted glasso MM (lam 0.01 lmax, eps 0.01)",40,"simulated, N = 100",3,0.7090897910529748,0.7051777919987217,0.7133364580804482,8,,True
+"sklearn graphical_lasso (reference, defaults)",40,"simulated, N = 100",3,0.0039139169966802,0.003610542044043541,0.025921749998815358,,,
+"Problem 1, beta = 0 (start of MM)",97,real S,3,0.47927233297377825,0.4682185410056263,0.48283745802473277,1,True,True
+"Log-sum MM on Problem 1 (lam 0.01, eps 0.01)",97,real S,3,14.74502579192631,14.704701915965416,14.900159084005281,50,True,False
+"ADMM graphical lasso, per-entry weights",97,real S,3,0.21884716709610075,0.2183311659609899,0.2191078329924494,232,,True
+"ADMM graphical lasso, no weights",97,real S,3,0.258105417015031,0.2578719579614699,0.26096187508665025,271,,True
+"Reweighted glasso MM (lam 0.01 lmax, eps 0.01)",97,real S,3,2.3083664999576285,2.302381416899152,2.3266160000348464,27,,True
+"sklearn graphical_lasso (reference, defaults)",97,real S,3,0.24540995806455612,0.23763795802369714,0.25010716693941504,,,

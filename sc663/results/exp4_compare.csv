@@ -1,0 +1,7 @@
+admm,sklearn,max_abs_Q_diff,both,admm_only,sklearn_only,jaccard,sklearn_n_iter,sklearn_conv_warning
+"admm default (tol 1e-4, 1000 iters)","sklearn default (tol 1e-4, enet 1e-4)",0.32938696092239717,71,0,0,1.0,4,False
+"admm default (tol 1e-4, 1000 iters)","sklearn tight (tol 1e-10, enet 1e-10)",0.3293798349620829,71,0,0,1.0,6,True
+"admm study setting (tol 1e-6, 50000 iters)","sklearn default (tol 1e-4, enet 1e-4)",0.004560357939000781,71,0,0,1.0,4,False
+"admm study setting (tol 1e-6, 50000 iters)","sklearn tight (tol 1e-10, enet 1e-10)",0.004553231978686512,71,0,0,1.0,6,True
+"admm tight (tol 1e-8, 200000 iters)","sklearn default (tol 1e-4, enet 1e-4)",0.00030346494607394687,71,0,0,1.0,4,False
+"admm tight (tol 1e-8, 200000 iters)","sklearn tight (tol 1e-10, enet 1e-10)",4.746175201653102e-05,71,0,0,1.0,6,True
