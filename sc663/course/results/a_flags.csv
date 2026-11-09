@@ -1,0 +1,4 @@
+N,rw_fits,rw_budget,rw_mm_cap,rw_admm_nonconv,rw_f_inc_rel,rw_refit_failed,glasso_admm_nonconv,glasso_refit_failed,glasso_fits,ns_lasso_warn_max
+20,1840,0,6,2,0,66,0,579,1600,1
+100,2000,0,3,0,0,0,0,0,1600,0
+400,2000,0,3,0,0,0,0,0,1600,0
