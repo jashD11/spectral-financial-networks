@@ -1,0 +1,16 @@
+\begin{tabular}{lrrrrrrrr}
+\toprule
+ & \multicolumn{4}{c}{$\ell_1$, $\beta =$} & \multicolumn{4}{c}{log-sum, $\lambda =$} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+data & 0 & 0.1 & 1 & 10 & 0.01 & 0.03 & 0.1 & 0.3 \\
+\midrule
+synthetic, $N=20$, edges & 144 & 173 & 350 & 743 & 91 & 75 & 58 & 45 \\
+\quad F1 & 0.45 & 0.44 & 0.33 & 0.20 & 0.46 & 0.46 & 0.44 & 0.41 \\
+synthetic, $N=100$, edges & 181 & 227 & 483 & 776 & 95 & 76 & 58 & 46 \\
+\quad F1 & 0.58 & 0.50 & 0.29 & 0.19 & 0.75 & 0.78 & 0.75 & 0.68 \\
+synthetic, $N=400$, edges & 187 & 265 & 594 & 780 & 81 & 72 & 59 & 47 \\
+\quad F1 & 0.60 & 0.47 & 0.24 & 0.19 & 0.95 & 0.94 & 0.84 & 0.74 \\
+\midrule NIFTY 50, edges & 441 & 478 & 723 & 1214 & 159 & 113 & 80 & 60 \\
+\quad within-sector share & 0.21 & 0.20 & 0.15 & 0.10 & 0.40 & 0.44 & 0.53 & 0.60 \\
+\bottomrule
+\end{tabular}
