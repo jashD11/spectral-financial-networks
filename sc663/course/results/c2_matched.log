@@ -1,0 +1,10 @@
+wrote /Users/jash/Financial_networks_project/sc663/course/results/c2_matched.csv (120 rows)
+                         edges    gap     tp     fp    f1   bias  bias_detected
+target_frac estimator                                                          
+0.500       glasso      37.100  0.100 31.100  6.000 0.560 -0.168         -0.207
+            reweighted  36.850 -0.150 31.100  5.750 0.561 -0.063          0.042
+1.000       glasso      73.900 -0.100 42.350 31.550 0.573 -0.138         -0.154
+            reweighted  73.750 -0.250 42.750 31.000 0.579 -0.031          0.031
+1.500       glasso     110.650 -0.350 49.000 61.650 0.531 -0.119         -0.128
+            reweighted 111.000  0.000 48.950 62.050 0.529 -0.017          0.027
+exit=0

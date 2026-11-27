@@ -21,8 +21,9 @@ def er_graph(seed, p=40, prob=0.1):
     return A | A.T
 
 
-def hub_graph(seed, p=40, n_hubs=4, size=10):
+def hub_graph(seed, p=40, n_hubs=None, size=10):
     """Disjoint stars of `size` nodes with randomly assigned membership and node order."""
+    n_hubs = p // size if n_hubs is None else n_hubs
     if n_hubs * size != p:
         raise ValueError("n_hubs * size must equal p")
     rng = np.random.default_rng([seed, p, 1202])

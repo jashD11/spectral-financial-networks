@@ -1,0 +1,9 @@
+# Python 3.12. Versions used for every result in the report.
+numpy==2.4.6
+scipy==1.18.0
+pandas==3.0.3
+matplotlib==3.11.1
+scikit-learn==1.9.0
+pytest==9.1.1
+# only for data/fetch_nifty.py (the frozen CSVs in data/ make it unnecessary)
+yfinance==1.7.0

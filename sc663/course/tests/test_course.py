@@ -138,3 +138,35 @@ def test_folds_partition():
 
 def test_ga_copy_is_unchanged_interface():
     assert callable(ga.solve) and callable(ga.reweighted)
+
+
+def test_hub_graph_at_p50_has_five_stars():
+    A = g.hub_graph(0, p=50)
+    deg = np.sort(A.sum(axis=1))
+    assert A[edges_of(50)].sum() == 45
+    assert list(deg[-5:]) == [9] * 5 and set(deg[:-5]) == {1}
+
+
+def test_q_is_fixed_across_data_seeds():
+    """Handout v2: Q stays fixed in a setting; only the data change with the seed."""
+    import a_simulation as a
+    _, Q1, _ = g.matched_precision("er", "dominance", a.Q_SEED, a.P)
+    _, Q2, _ = g.matched_precision("er", "dominance", a.Q_SEED, a.P)
+    assert np.array_equal(Q1, Q2)
+    X1, _ = g.sample(Q1, 50, 0)
+    X2, _ = g.sample(Q1, 50, 1)
+    assert not np.allclose(X1, X2)
+
+
+def test_c2_bisection_hits_target_edge_count():
+    import c2_matched as c2
+    A0, Q0, _ = g.matched_precision("er", "dominance", 0)
+    _, S = g.sample(Q0, 100, 0)
+    iu = edges_of(40)
+
+    def fit(lam):
+        e = es.glasso_path(S, [lam])[0]
+        return int(es.adjacency(e["Q"])[iu].sum()), e
+
+    lam, edges, _, _ = c2.bisect(fit, 50, 1e-3 * es.lambda_max(S), es.lambda_max(S))
+    assert abs(edges - 50) <= 1

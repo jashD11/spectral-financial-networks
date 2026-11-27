@@ -1,0 +1,13 @@
+wrote /Users/jash/Financial_networks_project/sc663/course/results/b_lambda.csv (4800 rows)
+wrote /Users/jash/Financial_networks_project/sc663/course/results/b_lambda_choice.csv (10 rows)
+estimator   scope network     q_method  k    lam     f1    tpr    fpr    edges  grid_size
+   glasso  pooled                      12 0.1116 0.7243 0.7161 0.0133  72.1375         30
+       ns  pooled                      12 0.1116 0.7853 0.7087 0.0045  61.1000         30
+   glasso setting      er    dominance 12 0.1116 0.7789 0.6975 0.0102  94.9500         30
+   glasso setting      er partial_orth 12 0.1116 0.7258 0.6112 0.0079  82.1000         30
+   glasso setting     hub    dominance  8 0.2319 0.8067 0.7589 0.0047  39.7000         30
+   glasso setting     hub partial_orth 11 0.1340 0.7060 0.6189 0.0051  33.8500         30
+       ns setting      er    dominance 13 0.0930 0.7946 0.7312 0.0119 100.9000         30
+       ns setting      er partial_orth 13 0.0930 0.7439 0.6613 0.0127  93.3500         30
+       ns setting     hub    dominance 10 0.1609 0.8945 0.8244 0.0007  37.9500         30
+       ns setting     hub partial_orth 12 0.1116 0.7550 0.6756 0.0043  35.5000         30
