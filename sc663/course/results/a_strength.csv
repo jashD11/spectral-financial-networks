@@ -1,0 +1,1441 @@
+network,q_method,N,seed,estimator,bin,n_edges,found
+er,dominance,20,0,glasso,below 0.1,16,3
+er,dominance,20,0,glasso,0.1 to 0.2,21,2
+er,dominance,20,0,glasso,0.2 and above,37,13
+er,dominance,20,0,ns,below 0.1,16,1
+er,dominance,20,0,ns,0.1 to 0.2,21,2
+er,dominance,20,0,ns,0.2 and above,37,13
+er,dominance,20,1,glasso,below 0.1,16,1
+er,dominance,20,1,glasso,0.1 to 0.2,21,4
+er,dominance,20,1,glasso,0.2 and above,37,23
+er,dominance,20,1,ns,below 0.1,16,1
+er,dominance,20,1,ns,0.1 to 0.2,21,7
+er,dominance,20,1,ns,0.2 and above,37,19
+er,dominance,20,2,glasso,below 0.1,16,0
+er,dominance,20,2,glasso,0.1 to 0.2,21,5
+er,dominance,20,2,glasso,0.2 and above,37,15
+er,dominance,20,2,ns,below 0.1,16,1
+er,dominance,20,2,ns,0.1 to 0.2,21,5
+er,dominance,20,2,ns,0.2 and above,37,15
+er,dominance,20,3,glasso,below 0.1,16,0
+er,dominance,20,3,glasso,0.1 to 0.2,21,5
+er,dominance,20,3,glasso,0.2 and above,37,15
+er,dominance,20,3,ns,below 0.1,16,1
+er,dominance,20,3,ns,0.1 to 0.2,21,5
+er,dominance,20,3,ns,0.2 and above,37,15
+er,dominance,20,4,glasso,below 0.1,16,3
+er,dominance,20,4,glasso,0.1 to 0.2,21,3
+er,dominance,20,4,glasso,0.2 and above,37,14
+er,dominance,20,4,ns,below 0.1,16,2
+er,dominance,20,4,ns,0.1 to 0.2,21,4
+er,dominance,20,4,ns,0.2 and above,37,13
+er,dominance,20,5,glasso,below 0.1,16,3
+er,dominance,20,5,glasso,0.1 to 0.2,21,4
+er,dominance,20,5,glasso,0.2 and above,37,16
+er,dominance,20,5,ns,below 0.1,16,1
+er,dominance,20,5,ns,0.1 to 0.2,21,4
+er,dominance,20,5,ns,0.2 and above,37,18
+er,dominance,20,6,glasso,below 0.1,16,3
+er,dominance,20,6,glasso,0.1 to 0.2,21,5
+er,dominance,20,6,glasso,0.2 and above,37,16
+er,dominance,20,6,ns,below 0.1,16,5
+er,dominance,20,6,ns,0.1 to 0.2,21,4
+er,dominance,20,6,ns,0.2 and above,37,15
+er,dominance,20,7,glasso,below 0.1,16,3
+er,dominance,20,7,glasso,0.1 to 0.2,21,3
+er,dominance,20,7,glasso,0.2 and above,37,18
+er,dominance,20,7,ns,below 0.1,16,3
+er,dominance,20,7,ns,0.1 to 0.2,21,4
+er,dominance,20,7,ns,0.2 and above,37,19
+er,dominance,20,8,glasso,below 0.1,16,1
+er,dominance,20,8,glasso,0.1 to 0.2,21,2
+er,dominance,20,8,glasso,0.2 and above,37,23
+er,dominance,20,8,ns,below 0.1,16,2
+er,dominance,20,8,ns,0.1 to 0.2,21,1
+er,dominance,20,8,ns,0.2 and above,37,22
+er,dominance,20,9,glasso,below 0.1,16,1
+er,dominance,20,9,glasso,0.1 to 0.2,21,5
+er,dominance,20,9,glasso,0.2 and above,37,19
+er,dominance,20,9,ns,below 0.1,16,1
+er,dominance,20,9,ns,0.1 to 0.2,21,3
+er,dominance,20,9,ns,0.2 and above,37,20
+er,dominance,20,10,glasso,below 0.1,16,0
+er,dominance,20,10,glasso,0.1 to 0.2,21,6
+er,dominance,20,10,glasso,0.2 and above,37,18
+er,dominance,20,10,ns,below 0.1,16,1
+er,dominance,20,10,ns,0.1 to 0.2,21,5
+er,dominance,20,10,ns,0.2 and above,37,17
+er,dominance,20,11,glasso,below 0.1,16,0
+er,dominance,20,11,glasso,0.1 to 0.2,21,7
+er,dominance,20,11,glasso,0.2 and above,37,11
+er,dominance,20,11,ns,below 0.1,16,1
+er,dominance,20,11,ns,0.1 to 0.2,21,7
+er,dominance,20,11,ns,0.2 and above,37,14
+er,dominance,20,12,glasso,below 0.1,16,2
+er,dominance,20,12,glasso,0.1 to 0.2,21,3
+er,dominance,20,12,glasso,0.2 and above,37,18
+er,dominance,20,12,ns,below 0.1,16,1
+er,dominance,20,12,ns,0.1 to 0.2,21,4
+er,dominance,20,12,ns,0.2 and above,37,18
+er,dominance,20,13,glasso,below 0.1,16,0
+er,dominance,20,13,glasso,0.1 to 0.2,21,4
+er,dominance,20,13,glasso,0.2 and above,37,21
+er,dominance,20,13,ns,below 0.1,16,1
+er,dominance,20,13,ns,0.1 to 0.2,21,2
+er,dominance,20,13,ns,0.2 and above,37,17
+er,dominance,20,14,glasso,below 0.1,16,3
+er,dominance,20,14,glasso,0.1 to 0.2,21,2
+er,dominance,20,14,glasso,0.2 and above,37,14
+er,dominance,20,14,ns,below 0.1,16,2
+er,dominance,20,14,ns,0.1 to 0.2,21,2
+er,dominance,20,14,ns,0.2 and above,37,14
+er,dominance,20,15,glasso,below 0.1,16,1
+er,dominance,20,15,glasso,0.1 to 0.2,21,6
+er,dominance,20,15,glasso,0.2 and above,37,16
+er,dominance,20,15,ns,below 0.1,16,1
+er,dominance,20,15,ns,0.1 to 0.2,21,4
+er,dominance,20,15,ns,0.2 and above,37,14
+er,dominance,20,16,glasso,below 0.1,16,0
+er,dominance,20,16,glasso,0.1 to 0.2,21,2
+er,dominance,20,16,glasso,0.2 and above,37,11
+er,dominance,20,16,ns,below 0.1,16,2
+er,dominance,20,16,ns,0.1 to 0.2,21,2
+er,dominance,20,16,ns,0.2 and above,37,14
+er,dominance,20,17,glasso,below 0.1,16,0
+er,dominance,20,17,glasso,0.1 to 0.2,21,2
+er,dominance,20,17,glasso,0.2 and above,37,15
+er,dominance,20,17,ns,below 0.1,16,0
+er,dominance,20,17,ns,0.1 to 0.2,21,1
+er,dominance,20,17,ns,0.2 and above,37,15
+er,dominance,20,18,glasso,below 0.1,16,1
+er,dominance,20,18,glasso,0.1 to 0.2,21,6
+er,dominance,20,18,glasso,0.2 and above,37,16
+er,dominance,20,18,ns,below 0.1,16,1
+er,dominance,20,18,ns,0.1 to 0.2,21,3
+er,dominance,20,18,ns,0.2 and above,37,14
+er,dominance,20,19,glasso,below 0.1,16,1
+er,dominance,20,19,glasso,0.1 to 0.2,21,4
+er,dominance,20,19,glasso,0.2 and above,37,18
+er,dominance,20,19,ns,below 0.1,16,1
+er,dominance,20,19,ns,0.1 to 0.2,21,5
+er,dominance,20,19,ns,0.2 and above,37,16
+er,dominance,100,0,glasso,below 0.1,16,2
+er,dominance,100,0,glasso,0.1 to 0.2,21,8
+er,dominance,100,0,glasso,0.2 and above,37,33
+er,dominance,100,0,ns,below 0.1,16,2
+er,dominance,100,0,ns,0.1 to 0.2,21,6
+er,dominance,100,0,ns,0.2 and above,37,34
+er,dominance,100,1,glasso,below 0.1,16,1
+er,dominance,100,1,glasso,0.1 to 0.2,21,15
+er,dominance,100,1,glasso,0.2 and above,37,33
+er,dominance,100,1,ns,below 0.1,16,0
+er,dominance,100,1,ns,0.1 to 0.2,21,13
+er,dominance,100,1,ns,0.2 and above,37,34
+er,dominance,100,2,glasso,below 0.1,16,1
+er,dominance,100,2,glasso,0.1 to 0.2,21,8
+er,dominance,100,2,glasso,0.2 and above,37,34
+er,dominance,100,2,ns,below 0.1,16,1
+er,dominance,100,2,ns,0.1 to 0.2,21,6
+er,dominance,100,2,ns,0.2 and above,37,33
+er,dominance,100,3,glasso,below 0.1,16,2
+er,dominance,100,3,glasso,0.1 to 0.2,21,7
+er,dominance,100,3,glasso,0.2 and above,37,33
+er,dominance,100,3,ns,below 0.1,16,3
+er,dominance,100,3,ns,0.1 to 0.2,21,8
+er,dominance,100,3,ns,0.2 and above,37,34
+er,dominance,100,4,glasso,below 0.1,16,1
+er,dominance,100,4,glasso,0.1 to 0.2,21,10
+er,dominance,100,4,glasso,0.2 and above,37,30
+er,dominance,100,4,ns,below 0.1,16,1
+er,dominance,100,4,ns,0.1 to 0.2,21,10
+er,dominance,100,4,ns,0.2 and above,37,33
+er,dominance,100,5,glasso,below 0.1,16,2
+er,dominance,100,5,glasso,0.1 to 0.2,21,8
+er,dominance,100,5,glasso,0.2 and above,37,33
+er,dominance,100,5,ns,below 0.1,16,3
+er,dominance,100,5,ns,0.1 to 0.2,21,8
+er,dominance,100,5,ns,0.2 and above,37,35
+er,dominance,100,6,glasso,below 0.1,16,1
+er,dominance,100,6,glasso,0.1 to 0.2,21,10
+er,dominance,100,6,glasso,0.2 and above,37,32
+er,dominance,100,6,ns,below 0.1,16,1
+er,dominance,100,6,ns,0.1 to 0.2,21,8
+er,dominance,100,6,ns,0.2 and above,37,30
+er,dominance,100,7,glasso,below 0.1,16,1
+er,dominance,100,7,glasso,0.1 to 0.2,21,4
+er,dominance,100,7,glasso,0.2 and above,37,30
+er,dominance,100,7,ns,below 0.1,16,1
+er,dominance,100,7,ns,0.1 to 0.2,21,10
+er,dominance,100,7,ns,0.2 and above,37,34
+er,dominance,100,8,glasso,below 0.1,16,3
+er,dominance,100,8,glasso,0.1 to 0.2,21,8
+er,dominance,100,8,glasso,0.2 and above,37,34
+er,dominance,100,8,ns,below 0.1,16,2
+er,dominance,100,8,ns,0.1 to 0.2,21,7
+er,dominance,100,8,ns,0.2 and above,37,32
+er,dominance,100,9,glasso,below 0.1,16,2
+er,dominance,100,9,glasso,0.1 to 0.2,21,6
+er,dominance,100,9,glasso,0.2 and above,37,31
+er,dominance,100,9,ns,below 0.1,16,2
+er,dominance,100,9,ns,0.1 to 0.2,21,8
+er,dominance,100,9,ns,0.2 and above,37,34
+er,dominance,100,10,glasso,below 0.1,16,1
+er,dominance,100,10,glasso,0.1 to 0.2,21,8
+er,dominance,100,10,glasso,0.2 and above,37,34
+er,dominance,100,10,ns,below 0.1,16,1
+er,dominance,100,10,ns,0.1 to 0.2,21,7
+er,dominance,100,10,ns,0.2 and above,37,34
+er,dominance,100,11,glasso,below 0.1,16,1
+er,dominance,100,11,glasso,0.1 to 0.2,21,9
+er,dominance,100,11,glasso,0.2 and above,37,33
+er,dominance,100,11,ns,below 0.1,16,1
+er,dominance,100,11,ns,0.1 to 0.2,21,9
+er,dominance,100,11,ns,0.2 and above,37,33
+er,dominance,100,12,glasso,below 0.1,16,3
+er,dominance,100,12,glasso,0.1 to 0.2,21,7
+er,dominance,100,12,glasso,0.2 and above,37,33
+er,dominance,100,12,ns,below 0.1,16,2
+er,dominance,100,12,ns,0.1 to 0.2,21,8
+er,dominance,100,12,ns,0.2 and above,37,34
+er,dominance,100,13,glasso,below 0.1,16,0
+er,dominance,100,13,glasso,0.1 to 0.2,21,8
+er,dominance,100,13,glasso,0.2 and above,37,30
+er,dominance,100,13,ns,below 0.1,16,2
+er,dominance,100,13,ns,0.1 to 0.2,21,11
+er,dominance,100,13,ns,0.2 and above,37,33
+er,dominance,100,14,glasso,below 0.1,16,4
+er,dominance,100,14,glasso,0.1 to 0.2,21,9
+er,dominance,100,14,glasso,0.2 and above,37,34
+er,dominance,100,14,ns,below 0.1,16,4
+er,dominance,100,14,ns,0.1 to 0.2,21,11
+er,dominance,100,14,ns,0.2 and above,37,35
+er,dominance,100,15,glasso,below 0.1,16,3
+er,dominance,100,15,glasso,0.1 to 0.2,21,8
+er,dominance,100,15,glasso,0.2 and above,37,36
+er,dominance,100,15,ns,below 0.1,16,2
+er,dominance,100,15,ns,0.1 to 0.2,21,8
+er,dominance,100,15,ns,0.2 and above,37,37
+er,dominance,100,16,glasso,below 0.1,16,2
+er,dominance,100,16,glasso,0.1 to 0.2,21,7
+er,dominance,100,16,glasso,0.2 and above,37,30
+er,dominance,100,16,ns,below 0.1,16,1
+er,dominance,100,16,ns,0.1 to 0.2,21,7
+er,dominance,100,16,ns,0.2 and above,37,32
+er,dominance,100,17,glasso,below 0.1,16,2
+er,dominance,100,17,glasso,0.1 to 0.2,21,7
+er,dominance,100,17,glasso,0.2 and above,37,35
+er,dominance,100,17,ns,below 0.1,16,2
+er,dominance,100,17,ns,0.1 to 0.2,21,7
+er,dominance,100,17,ns,0.2 and above,37,34
+er,dominance,100,18,glasso,below 0.1,16,1
+er,dominance,100,18,glasso,0.1 to 0.2,21,7
+er,dominance,100,18,glasso,0.2 and above,37,35
+er,dominance,100,18,ns,below 0.1,16,1
+er,dominance,100,18,ns,0.1 to 0.2,21,10
+er,dominance,100,18,ns,0.2 and above,37,34
+er,dominance,100,19,glasso,below 0.1,16,2
+er,dominance,100,19,glasso,0.1 to 0.2,21,9
+er,dominance,100,19,glasso,0.2 and above,37,32
+er,dominance,100,19,ns,below 0.1,16,1
+er,dominance,100,19,ns,0.1 to 0.2,21,8
+er,dominance,100,19,ns,0.2 and above,37,34
+er,dominance,400,0,glasso,below 0.1,16,1
+er,dominance,400,0,glasso,0.1 to 0.2,21,14
+er,dominance,400,0,glasso,0.2 and above,37,37
+er,dominance,400,0,ns,below 0.1,16,2
+er,dominance,400,0,ns,0.1 to 0.2,21,16
+er,dominance,400,0,ns,0.2 and above,37,37
+er,dominance,400,1,glasso,below 0.1,16,5
+er,dominance,400,1,glasso,0.1 to 0.2,21,15
+er,dominance,400,1,glasso,0.2 and above,37,37
+er,dominance,400,1,ns,below 0.1,16,4
+er,dominance,400,1,ns,0.1 to 0.2,21,15
+er,dominance,400,1,ns,0.2 and above,37,37
+er,dominance,400,2,glasso,below 0.1,16,4
+er,dominance,400,2,glasso,0.1 to 0.2,21,17
+er,dominance,400,2,glasso,0.2 and above,37,37
+er,dominance,400,2,ns,below 0.1,16,2
+er,dominance,400,2,ns,0.1 to 0.2,21,19
+er,dominance,400,2,ns,0.2 and above,37,37
+er,dominance,400,3,glasso,below 0.1,16,4
+er,dominance,400,3,glasso,0.1 to 0.2,21,14
+er,dominance,400,3,glasso,0.2 and above,37,37
+er,dominance,400,3,ns,below 0.1,16,2
+er,dominance,400,3,ns,0.1 to 0.2,21,15
+er,dominance,400,3,ns,0.2 and above,37,37
+er,dominance,400,4,glasso,below 0.1,16,2
+er,dominance,400,4,glasso,0.1 to 0.2,21,16
+er,dominance,400,4,glasso,0.2 and above,37,37
+er,dominance,400,4,ns,below 0.1,16,2
+er,dominance,400,4,ns,0.1 to 0.2,21,17
+er,dominance,400,4,ns,0.2 and above,37,37
+er,dominance,400,5,glasso,below 0.1,16,1
+er,dominance,400,5,glasso,0.1 to 0.2,21,19
+er,dominance,400,5,glasso,0.2 and above,37,37
+er,dominance,400,5,ns,below 0.1,16,2
+er,dominance,400,5,ns,0.1 to 0.2,21,19
+er,dominance,400,5,ns,0.2 and above,37,37
+er,dominance,400,6,glasso,below 0.1,16,3
+er,dominance,400,6,glasso,0.1 to 0.2,21,16
+er,dominance,400,6,glasso,0.2 and above,37,37
+er,dominance,400,6,ns,below 0.1,16,4
+er,dominance,400,6,ns,0.1 to 0.2,21,17
+er,dominance,400,6,ns,0.2 and above,37,37
+er,dominance,400,7,glasso,below 0.1,16,3
+er,dominance,400,7,glasso,0.1 to 0.2,21,16
+er,dominance,400,7,glasso,0.2 and above,37,37
+er,dominance,400,7,ns,below 0.1,16,2
+er,dominance,400,7,ns,0.1 to 0.2,21,16
+er,dominance,400,7,ns,0.2 and above,37,37
+er,dominance,400,8,glasso,below 0.1,16,6
+er,dominance,400,8,glasso,0.1 to 0.2,21,17
+er,dominance,400,8,glasso,0.2 and above,37,37
+er,dominance,400,8,ns,below 0.1,16,8
+er,dominance,400,8,ns,0.1 to 0.2,21,17
+er,dominance,400,8,ns,0.2 and above,37,37
+er,dominance,400,9,glasso,below 0.1,16,3
+er,dominance,400,9,glasso,0.1 to 0.2,21,15
+er,dominance,400,9,glasso,0.2 and above,37,37
+er,dominance,400,9,ns,below 0.1,16,3
+er,dominance,400,9,ns,0.1 to 0.2,21,18
+er,dominance,400,9,ns,0.2 and above,37,37
+er,dominance,400,10,glasso,below 0.1,16,3
+er,dominance,400,10,glasso,0.1 to 0.2,21,11
+er,dominance,400,10,glasso,0.2 and above,37,37
+er,dominance,400,10,ns,below 0.1,16,4
+er,dominance,400,10,ns,0.1 to 0.2,21,18
+er,dominance,400,10,ns,0.2 and above,37,37
+er,dominance,400,11,glasso,below 0.1,16,6
+er,dominance,400,11,glasso,0.1 to 0.2,21,15
+er,dominance,400,11,glasso,0.2 and above,37,37
+er,dominance,400,11,ns,below 0.1,16,6
+er,dominance,400,11,ns,0.1 to 0.2,21,16
+er,dominance,400,11,ns,0.2 and above,37,37
+er,dominance,400,12,glasso,below 0.1,16,4
+er,dominance,400,12,glasso,0.1 to 0.2,21,16
+er,dominance,400,12,glasso,0.2 and above,37,37
+er,dominance,400,12,ns,below 0.1,16,3
+er,dominance,400,12,ns,0.1 to 0.2,21,16
+er,dominance,400,12,ns,0.2 and above,37,37
+er,dominance,400,13,glasso,below 0.1,16,2
+er,dominance,400,13,glasso,0.1 to 0.2,21,18
+er,dominance,400,13,glasso,0.2 and above,37,37
+er,dominance,400,13,ns,below 0.1,16,3
+er,dominance,400,13,ns,0.1 to 0.2,21,19
+er,dominance,400,13,ns,0.2 and above,37,37
+er,dominance,400,14,glasso,below 0.1,16,2
+er,dominance,400,14,glasso,0.1 to 0.2,21,12
+er,dominance,400,14,glasso,0.2 and above,37,37
+er,dominance,400,14,ns,below 0.1,16,4
+er,dominance,400,14,ns,0.1 to 0.2,21,14
+er,dominance,400,14,ns,0.2 and above,37,37
+er,dominance,400,15,glasso,below 0.1,16,4
+er,dominance,400,15,glasso,0.1 to 0.2,21,16
+er,dominance,400,15,glasso,0.2 and above,37,37
+er,dominance,400,15,ns,below 0.1,16,6
+er,dominance,400,15,ns,0.1 to 0.2,21,17
+er,dominance,400,15,ns,0.2 and above,37,37
+er,dominance,400,16,glasso,below 0.1,16,4
+er,dominance,400,16,glasso,0.1 to 0.2,21,17
+er,dominance,400,16,glasso,0.2 and above,37,37
+er,dominance,400,16,ns,below 0.1,16,6
+er,dominance,400,16,ns,0.1 to 0.2,21,18
+er,dominance,400,16,ns,0.2 and above,37,37
+er,dominance,400,17,glasso,below 0.1,16,3
+er,dominance,400,17,glasso,0.1 to 0.2,21,16
+er,dominance,400,17,glasso,0.2 and above,37,37
+er,dominance,400,17,ns,below 0.1,16,2
+er,dominance,400,17,ns,0.1 to 0.2,21,19
+er,dominance,400,17,ns,0.2 and above,37,37
+er,dominance,400,18,glasso,below 0.1,16,3
+er,dominance,400,18,glasso,0.1 to 0.2,21,12
+er,dominance,400,18,glasso,0.2 and above,37,37
+er,dominance,400,18,ns,below 0.1,16,3
+er,dominance,400,18,ns,0.1 to 0.2,21,16
+er,dominance,400,18,ns,0.2 and above,37,37
+er,dominance,400,19,glasso,below 0.1,16,4
+er,dominance,400,19,glasso,0.1 to 0.2,21,17
+er,dominance,400,19,glasso,0.2 and above,37,37
+er,dominance,400,19,ns,below 0.1,16,4
+er,dominance,400,19,ns,0.1 to 0.2,21,17
+er,dominance,400,19,ns,0.2 and above,37,37
+er,partial_orth,20,0,glasso,below 0.1,32,2
+er,partial_orth,20,0,glasso,0.1 to 0.2,19,3
+er,partial_orth,20,0,glasso,0.2 and above,23,12
+er,partial_orth,20,0,ns,below 0.1,32,2
+er,partial_orth,20,0,ns,0.1 to 0.2,19,3
+er,partial_orth,20,0,ns,0.2 and above,23,8
+er,partial_orth,20,1,glasso,below 0.1,32,2
+er,partial_orth,20,1,glasso,0.1 to 0.2,19,2
+er,partial_orth,20,1,glasso,0.2 and above,23,9
+er,partial_orth,20,1,ns,below 0.1,32,3
+er,partial_orth,20,1,ns,0.1 to 0.2,19,4
+er,partial_orth,20,1,ns,0.2 and above,23,11
+er,partial_orth,20,2,glasso,below 0.1,32,1
+er,partial_orth,20,2,glasso,0.1 to 0.2,19,3
+er,partial_orth,20,2,glasso,0.2 and above,23,8
+er,partial_orth,20,2,ns,below 0.1,32,2
+er,partial_orth,20,2,ns,0.1 to 0.2,19,4
+er,partial_orth,20,2,ns,0.2 and above,23,9
+er,partial_orth,20,3,glasso,below 0.1,32,2
+er,partial_orth,20,3,glasso,0.1 to 0.2,19,5
+er,partial_orth,20,3,glasso,0.2 and above,23,10
+er,partial_orth,20,3,ns,below 0.1,32,2
+er,partial_orth,20,3,ns,0.1 to 0.2,19,6
+er,partial_orth,20,3,ns,0.2 and above,23,6
+er,partial_orth,20,4,glasso,below 0.1,32,2
+er,partial_orth,20,4,glasso,0.1 to 0.2,19,2
+er,partial_orth,20,4,glasso,0.2 and above,23,10
+er,partial_orth,20,4,ns,below 0.1,32,2
+er,partial_orth,20,4,ns,0.1 to 0.2,19,4
+er,partial_orth,20,4,ns,0.2 and above,23,9
+er,partial_orth,20,5,glasso,below 0.1,32,1
+er,partial_orth,20,5,glasso,0.1 to 0.2,19,4
+er,partial_orth,20,5,glasso,0.2 and above,23,9
+er,partial_orth,20,5,ns,below 0.1,32,2
+er,partial_orth,20,5,ns,0.1 to 0.2,19,2
+er,partial_orth,20,5,ns,0.2 and above,23,9
+er,partial_orth,20,6,glasso,below 0.1,32,5
+er,partial_orth,20,6,glasso,0.1 to 0.2,19,3
+er,partial_orth,20,6,glasso,0.2 and above,23,14
+er,partial_orth,20,6,ns,below 0.1,32,4
+er,partial_orth,20,6,ns,0.1 to 0.2,19,3
+er,partial_orth,20,6,ns,0.2 and above,23,11
+er,partial_orth,20,7,glasso,below 0.1,32,8
+er,partial_orth,20,7,glasso,0.1 to 0.2,19,4
+er,partial_orth,20,7,glasso,0.2 and above,23,12
+er,partial_orth,20,7,ns,below 0.1,32,6
+er,partial_orth,20,7,ns,0.1 to 0.2,19,4
+er,partial_orth,20,7,ns,0.2 and above,23,12
+er,partial_orth,20,8,glasso,below 0.1,32,4
+er,partial_orth,20,8,glasso,0.1 to 0.2,19,2
+er,partial_orth,20,8,glasso,0.2 and above,23,14
+er,partial_orth,20,8,ns,below 0.1,32,2
+er,partial_orth,20,8,ns,0.1 to 0.2,19,1
+er,partial_orth,20,8,ns,0.2 and above,23,11
+er,partial_orth,20,9,glasso,below 0.1,32,2
+er,partial_orth,20,9,glasso,0.1 to 0.2,19,3
+er,partial_orth,20,9,glasso,0.2 and above,23,12
+er,partial_orth,20,9,ns,below 0.1,32,2
+er,partial_orth,20,9,ns,0.1 to 0.2,19,2
+er,partial_orth,20,9,ns,0.2 and above,23,8
+er,partial_orth,20,10,glasso,below 0.1,32,0
+er,partial_orth,20,10,glasso,0.1 to 0.2,19,5
+er,partial_orth,20,10,glasso,0.2 and above,23,10
+er,partial_orth,20,10,ns,below 0.1,32,3
+er,partial_orth,20,10,ns,0.1 to 0.2,19,7
+er,partial_orth,20,10,ns,0.2 and above,23,9
+er,partial_orth,20,11,glasso,below 0.1,32,6
+er,partial_orth,20,11,glasso,0.1 to 0.2,19,6
+er,partial_orth,20,11,glasso,0.2 and above,23,12
+er,partial_orth,20,11,ns,below 0.1,32,3
+er,partial_orth,20,11,ns,0.1 to 0.2,19,7
+er,partial_orth,20,11,ns,0.2 and above,23,10
+er,partial_orth,20,12,glasso,below 0.1,32,5
+er,partial_orth,20,12,glasso,0.1 to 0.2,19,6
+er,partial_orth,20,12,glasso,0.2 and above,23,9
+er,partial_orth,20,12,ns,below 0.1,32,2
+er,partial_orth,20,12,ns,0.1 to 0.2,19,7
+er,partial_orth,20,12,ns,0.2 and above,23,7
+er,partial_orth,20,13,glasso,below 0.1,32,4
+er,partial_orth,20,13,glasso,0.1 to 0.2,19,3
+er,partial_orth,20,13,glasso,0.2 and above,23,11
+er,partial_orth,20,13,ns,below 0.1,32,6
+er,partial_orth,20,13,ns,0.1 to 0.2,19,2
+er,partial_orth,20,13,ns,0.2 and above,23,10
+er,partial_orth,20,14,glasso,below 0.1,32,4
+er,partial_orth,20,14,glasso,0.1 to 0.2,19,3
+er,partial_orth,20,14,glasso,0.2 and above,23,9
+er,partial_orth,20,14,ns,below 0.1,32,2
+er,partial_orth,20,14,ns,0.1 to 0.2,19,1
+er,partial_orth,20,14,ns,0.2 and above,23,5
+er,partial_orth,20,15,glasso,below 0.1,32,2
+er,partial_orth,20,15,glasso,0.1 to 0.2,19,1
+er,partial_orth,20,15,glasso,0.2 and above,23,13
+er,partial_orth,20,15,ns,below 0.1,32,3
+er,partial_orth,20,15,ns,0.1 to 0.2,19,1
+er,partial_orth,20,15,ns,0.2 and above,23,12
+er,partial_orth,20,16,glasso,below 0.1,32,2
+er,partial_orth,20,16,glasso,0.1 to 0.2,19,2
+er,partial_orth,20,16,glasso,0.2 and above,23,8
+er,partial_orth,20,16,ns,below 0.1,32,2
+er,partial_orth,20,16,ns,0.1 to 0.2,19,3
+er,partial_orth,20,16,ns,0.2 and above,23,10
+er,partial_orth,20,17,glasso,below 0.1,32,3
+er,partial_orth,20,17,glasso,0.1 to 0.2,19,3
+er,partial_orth,20,17,glasso,0.2 and above,23,12
+er,partial_orth,20,17,ns,below 0.1,32,3
+er,partial_orth,20,17,ns,0.1 to 0.2,19,5
+er,partial_orth,20,17,ns,0.2 and above,23,11
+er,partial_orth,20,18,glasso,below 0.1,32,1
+er,partial_orth,20,18,glasso,0.1 to 0.2,19,3
+er,partial_orth,20,18,glasso,0.2 and above,23,13
+er,partial_orth,20,18,ns,below 0.1,32,3
+er,partial_orth,20,18,ns,0.1 to 0.2,19,5
+er,partial_orth,20,18,ns,0.2 and above,23,13
+er,partial_orth,20,19,glasso,below 0.1,32,3
+er,partial_orth,20,19,glasso,0.1 to 0.2,19,1
+er,partial_orth,20,19,glasso,0.2 and above,23,11
+er,partial_orth,20,19,ns,below 0.1,32,2
+er,partial_orth,20,19,ns,0.1 to 0.2,19,2
+er,partial_orth,20,19,ns,0.2 and above,23,13
+er,partial_orth,100,0,glasso,below 0.1,32,3
+er,partial_orth,100,0,glasso,0.1 to 0.2,19,9
+er,partial_orth,100,0,glasso,0.2 and above,23,19
+er,partial_orth,100,0,ns,below 0.1,32,3
+er,partial_orth,100,0,ns,0.1 to 0.2,19,8
+er,partial_orth,100,0,ns,0.2 and above,23,20
+er,partial_orth,100,1,glasso,below 0.1,32,5
+er,partial_orth,100,1,glasso,0.1 to 0.2,19,7
+er,partial_orth,100,1,glasso,0.2 and above,23,20
+er,partial_orth,100,1,ns,below 0.1,32,3
+er,partial_orth,100,1,ns,0.1 to 0.2,19,7
+er,partial_orth,100,1,ns,0.2 and above,23,19
+er,partial_orth,100,2,glasso,below 0.1,32,4
+er,partial_orth,100,2,glasso,0.1 to 0.2,19,11
+er,partial_orth,100,2,glasso,0.2 and above,23,19
+er,partial_orth,100,2,ns,below 0.1,32,3
+er,partial_orth,100,2,ns,0.1 to 0.2,19,10
+er,partial_orth,100,2,ns,0.2 and above,23,21
+er,partial_orth,100,3,glasso,below 0.1,32,5
+er,partial_orth,100,3,glasso,0.1 to 0.2,19,8
+er,partial_orth,100,3,glasso,0.2 and above,23,16
+er,partial_orth,100,3,ns,below 0.1,32,5
+er,partial_orth,100,3,ns,0.1 to 0.2,19,9
+er,partial_orth,100,3,ns,0.2 and above,23,18
+er,partial_orth,100,4,glasso,below 0.1,32,5
+er,partial_orth,100,4,glasso,0.1 to 0.2,19,5
+er,partial_orth,100,4,glasso,0.2 and above,23,20
+er,partial_orth,100,4,ns,below 0.1,32,4
+er,partial_orth,100,4,ns,0.1 to 0.2,19,4
+er,partial_orth,100,4,ns,0.2 and above,23,21
+er,partial_orth,100,5,glasso,below 0.1,32,3
+er,partial_orth,100,5,glasso,0.1 to 0.2,19,12
+er,partial_orth,100,5,glasso,0.2 and above,23,22
+er,partial_orth,100,5,ns,below 0.1,32,2
+er,partial_orth,100,5,ns,0.1 to 0.2,19,13
+er,partial_orth,100,5,ns,0.2 and above,23,22
+er,partial_orth,100,6,glasso,below 0.1,32,2
+er,partial_orth,100,6,glasso,0.1 to 0.2,19,9
+er,partial_orth,100,6,glasso,0.2 and above,23,20
+er,partial_orth,100,6,ns,below 0.1,32,1
+er,partial_orth,100,6,ns,0.1 to 0.2,19,7
+er,partial_orth,100,6,ns,0.2 and above,23,19
+er,partial_orth,100,7,glasso,below 0.1,32,5
+er,partial_orth,100,7,glasso,0.1 to 0.2,19,6
+er,partial_orth,100,7,glasso,0.2 and above,23,18
+er,partial_orth,100,7,ns,below 0.1,32,6
+er,partial_orth,100,7,ns,0.1 to 0.2,19,5
+er,partial_orth,100,7,ns,0.2 and above,23,17
+er,partial_orth,100,8,glasso,below 0.1,32,5
+er,partial_orth,100,8,glasso,0.1 to 0.2,19,4
+er,partial_orth,100,8,glasso,0.2 and above,23,20
+er,partial_orth,100,8,ns,below 0.1,32,7
+er,partial_orth,100,8,ns,0.1 to 0.2,19,6
+er,partial_orth,100,8,ns,0.2 and above,23,22
+er,partial_orth,100,9,glasso,below 0.1,32,4
+er,partial_orth,100,9,glasso,0.1 to 0.2,19,8
+er,partial_orth,100,9,glasso,0.2 and above,23,20
+er,partial_orth,100,9,ns,below 0.1,32,3
+er,partial_orth,100,9,ns,0.1 to 0.2,19,7
+er,partial_orth,100,9,ns,0.2 and above,23,21
+er,partial_orth,100,10,glasso,below 0.1,32,4
+er,partial_orth,100,10,glasso,0.1 to 0.2,19,7
+er,partial_orth,100,10,glasso,0.2 and above,23,22
+er,partial_orth,100,10,ns,below 0.1,32,7
+er,partial_orth,100,10,ns,0.1 to 0.2,19,8
+er,partial_orth,100,10,ns,0.2 and above,23,22
+er,partial_orth,100,11,glasso,below 0.1,32,0
+er,partial_orth,100,11,glasso,0.1 to 0.2,19,10
+er,partial_orth,100,11,glasso,0.2 and above,23,19
+er,partial_orth,100,11,ns,below 0.1,32,0
+er,partial_orth,100,11,ns,0.1 to 0.2,19,9
+er,partial_orth,100,11,ns,0.2 and above,23,19
+er,partial_orth,100,12,glasso,below 0.1,32,3
+er,partial_orth,100,12,glasso,0.1 to 0.2,19,10
+er,partial_orth,100,12,glasso,0.2 and above,23,18
+er,partial_orth,100,12,ns,below 0.1,32,5
+er,partial_orth,100,12,ns,0.1 to 0.2,19,11
+er,partial_orth,100,12,ns,0.2 and above,23,19
+er,partial_orth,100,13,glasso,below 0.1,32,4
+er,partial_orth,100,13,glasso,0.1 to 0.2,19,7
+er,partial_orth,100,13,glasso,0.2 and above,23,20
+er,partial_orth,100,13,ns,below 0.1,32,3
+er,partial_orth,100,13,ns,0.1 to 0.2,19,7
+er,partial_orth,100,13,ns,0.2 and above,23,21
+er,partial_orth,100,14,glasso,below 0.1,32,4
+er,partial_orth,100,14,glasso,0.1 to 0.2,19,9
+er,partial_orth,100,14,glasso,0.2 and above,23,20
+er,partial_orth,100,14,ns,below 0.1,32,4
+er,partial_orth,100,14,ns,0.1 to 0.2,19,8
+er,partial_orth,100,14,ns,0.2 and above,23,21
+er,partial_orth,100,15,glasso,below 0.1,32,1
+er,partial_orth,100,15,glasso,0.1 to 0.2,19,9
+er,partial_orth,100,15,glasso,0.2 and above,23,21
+er,partial_orth,100,15,ns,below 0.1,32,1
+er,partial_orth,100,15,ns,0.1 to 0.2,19,9
+er,partial_orth,100,15,ns,0.2 and above,23,19
+er,partial_orth,100,16,glasso,below 0.1,32,3
+er,partial_orth,100,16,glasso,0.1 to 0.2,19,7
+er,partial_orth,100,16,glasso,0.2 and above,23,18
+er,partial_orth,100,16,ns,below 0.1,32,3
+er,partial_orth,100,16,ns,0.1 to 0.2,19,8
+er,partial_orth,100,16,ns,0.2 and above,23,18
+er,partial_orth,100,17,glasso,below 0.1,32,4
+er,partial_orth,100,17,glasso,0.1 to 0.2,19,6
+er,partial_orth,100,17,glasso,0.2 and above,23,20
+er,partial_orth,100,17,ns,below 0.1,32,4
+er,partial_orth,100,17,ns,0.1 to 0.2,19,7
+er,partial_orth,100,17,ns,0.2 and above,23,21
+er,partial_orth,100,18,glasso,below 0.1,32,1
+er,partial_orth,100,18,glasso,0.1 to 0.2,19,7
+er,partial_orth,100,18,glasso,0.2 and above,23,19
+er,partial_orth,100,18,ns,below 0.1,32,1
+er,partial_orth,100,18,ns,0.1 to 0.2,19,7
+er,partial_orth,100,18,ns,0.2 and above,23,20
+er,partial_orth,100,19,glasso,below 0.1,32,10
+er,partial_orth,100,19,glasso,0.1 to 0.2,19,8
+er,partial_orth,100,19,glasso,0.2 and above,23,20
+er,partial_orth,100,19,ns,below 0.1,32,6
+er,partial_orth,100,19,ns,0.1 to 0.2,19,7
+er,partial_orth,100,19,ns,0.2 and above,23,21
+er,partial_orth,400,0,glasso,below 0.1,32,6
+er,partial_orth,400,0,glasso,0.1 to 0.2,19,17
+er,partial_orth,400,0,glasso,0.2 and above,23,23
+er,partial_orth,400,0,ns,below 0.1,32,9
+er,partial_orth,400,0,ns,0.1 to 0.2,19,17
+er,partial_orth,400,0,ns,0.2 and above,23,23
+er,partial_orth,400,1,glasso,below 0.1,32,6
+er,partial_orth,400,1,glasso,0.1 to 0.2,19,15
+er,partial_orth,400,1,glasso,0.2 and above,23,23
+er,partial_orth,400,1,ns,below 0.1,32,6
+er,partial_orth,400,1,ns,0.1 to 0.2,19,15
+er,partial_orth,400,1,ns,0.2 and above,23,23
+er,partial_orth,400,2,glasso,below 0.1,32,9
+er,partial_orth,400,2,glasso,0.1 to 0.2,19,17
+er,partial_orth,400,2,glasso,0.2 and above,23,23
+er,partial_orth,400,2,ns,below 0.1,32,8
+er,partial_orth,400,2,ns,0.1 to 0.2,19,18
+er,partial_orth,400,2,ns,0.2 and above,23,23
+er,partial_orth,400,3,glasso,below 0.1,32,5
+er,partial_orth,400,3,glasso,0.1 to 0.2,19,15
+er,partial_orth,400,3,glasso,0.2 and above,23,22
+er,partial_orth,400,3,ns,below 0.1,32,5
+er,partial_orth,400,3,ns,0.1 to 0.2,19,16
+er,partial_orth,400,3,ns,0.2 and above,23,23
+er,partial_orth,400,4,glasso,below 0.1,32,7
+er,partial_orth,400,4,glasso,0.1 to 0.2,19,16
+er,partial_orth,400,4,glasso,0.2 and above,23,22
+er,partial_orth,400,4,ns,below 0.1,32,9
+er,partial_orth,400,4,ns,0.1 to 0.2,19,18
+er,partial_orth,400,4,ns,0.2 and above,23,22
+er,partial_orth,400,5,glasso,below 0.1,32,9
+er,partial_orth,400,5,glasso,0.1 to 0.2,19,17
+er,partial_orth,400,5,glasso,0.2 and above,23,23
+er,partial_orth,400,5,ns,below 0.1,32,11
+er,partial_orth,400,5,ns,0.1 to 0.2,19,18
+er,partial_orth,400,5,ns,0.2 and above,23,23
+er,partial_orth,400,6,glasso,below 0.1,32,9
+er,partial_orth,400,6,glasso,0.1 to 0.2,19,15
+er,partial_orth,400,6,glasso,0.2 and above,23,23
+er,partial_orth,400,6,ns,below 0.1,32,8
+er,partial_orth,400,6,ns,0.1 to 0.2,19,15
+er,partial_orth,400,6,ns,0.2 and above,23,23
+er,partial_orth,400,7,glasso,below 0.1,32,11
+er,partial_orth,400,7,glasso,0.1 to 0.2,19,15
+er,partial_orth,400,7,glasso,0.2 and above,23,23
+er,partial_orth,400,7,ns,below 0.1,32,8
+er,partial_orth,400,7,ns,0.1 to 0.2,19,16
+er,partial_orth,400,7,ns,0.2 and above,23,23
+er,partial_orth,400,8,glasso,below 0.1,32,10
+er,partial_orth,400,8,glasso,0.1 to 0.2,19,13
+er,partial_orth,400,8,glasso,0.2 and above,23,23
+er,partial_orth,400,8,ns,below 0.1,32,5
+er,partial_orth,400,8,ns,0.1 to 0.2,19,13
+er,partial_orth,400,8,ns,0.2 and above,23,23
+er,partial_orth,400,9,glasso,below 0.1,32,8
+er,partial_orth,400,9,glasso,0.1 to 0.2,19,18
+er,partial_orth,400,9,glasso,0.2 and above,23,23
+er,partial_orth,400,9,ns,below 0.1,32,9
+er,partial_orth,400,9,ns,0.1 to 0.2,19,18
+er,partial_orth,400,9,ns,0.2 and above,23,23
+er,partial_orth,400,10,glasso,below 0.1,32,8
+er,partial_orth,400,10,glasso,0.1 to 0.2,19,14
+er,partial_orth,400,10,glasso,0.2 and above,23,23
+er,partial_orth,400,10,ns,below 0.1,32,10
+er,partial_orth,400,10,ns,0.1 to 0.2,19,13
+er,partial_orth,400,10,ns,0.2 and above,23,23
+er,partial_orth,400,11,glasso,below 0.1,32,7
+er,partial_orth,400,11,glasso,0.1 to 0.2,19,16
+er,partial_orth,400,11,glasso,0.2 and above,23,23
+er,partial_orth,400,11,ns,below 0.1,32,10
+er,partial_orth,400,11,ns,0.1 to 0.2,19,17
+er,partial_orth,400,11,ns,0.2 and above,23,23
+er,partial_orth,400,12,glasso,below 0.1,32,7
+er,partial_orth,400,12,glasso,0.1 to 0.2,19,15
+er,partial_orth,400,12,glasso,0.2 and above,23,23
+er,partial_orth,400,12,ns,below 0.1,32,7
+er,partial_orth,400,12,ns,0.1 to 0.2,19,17
+er,partial_orth,400,12,ns,0.2 and above,23,23
+er,partial_orth,400,13,glasso,below 0.1,32,6
+er,partial_orth,400,13,glasso,0.1 to 0.2,19,15
+er,partial_orth,400,13,glasso,0.2 and above,23,23
+er,partial_orth,400,13,ns,below 0.1,32,5
+er,partial_orth,400,13,ns,0.1 to 0.2,19,14
+er,partial_orth,400,13,ns,0.2 and above,23,23
+er,partial_orth,400,14,glasso,below 0.1,32,6
+er,partial_orth,400,14,glasso,0.1 to 0.2,19,16
+er,partial_orth,400,14,glasso,0.2 and above,23,22
+er,partial_orth,400,14,ns,below 0.1,32,5
+er,partial_orth,400,14,ns,0.1 to 0.2,19,15
+er,partial_orth,400,14,ns,0.2 and above,23,23
+er,partial_orth,400,15,glasso,below 0.1,32,6
+er,partial_orth,400,15,glasso,0.1 to 0.2,19,16
+er,partial_orth,400,15,glasso,0.2 and above,23,23
+er,partial_orth,400,15,ns,below 0.1,32,3
+er,partial_orth,400,15,ns,0.1 to 0.2,19,15
+er,partial_orth,400,15,ns,0.2 and above,23,23
+er,partial_orth,400,16,glasso,below 0.1,32,4
+er,partial_orth,400,16,glasso,0.1 to 0.2,19,15
+er,partial_orth,400,16,glasso,0.2 and above,23,23
+er,partial_orth,400,16,ns,below 0.1,32,10
+er,partial_orth,400,16,ns,0.1 to 0.2,19,17
+er,partial_orth,400,16,ns,0.2 and above,23,23
+er,partial_orth,400,17,glasso,below 0.1,32,11
+er,partial_orth,400,17,glasso,0.1 to 0.2,19,17
+er,partial_orth,400,17,glasso,0.2 and above,23,23
+er,partial_orth,400,17,ns,below 0.1,32,5
+er,partial_orth,400,17,ns,0.1 to 0.2,19,15
+er,partial_orth,400,17,ns,0.2 and above,23,23
+er,partial_orth,400,18,glasso,below 0.1,32,7
+er,partial_orth,400,18,glasso,0.1 to 0.2,19,13
+er,partial_orth,400,18,glasso,0.2 and above,23,23
+er,partial_orth,400,18,ns,below 0.1,32,8
+er,partial_orth,400,18,ns,0.1 to 0.2,19,16
+er,partial_orth,400,18,ns,0.2 and above,23,23
+er,partial_orth,400,19,glasso,below 0.1,32,6
+er,partial_orth,400,19,glasso,0.1 to 0.2,19,14
+er,partial_orth,400,19,glasso,0.2 and above,23,23
+er,partial_orth,400,19,ns,below 0.1,32,9
+er,partial_orth,400,19,ns,0.1 to 0.2,19,15
+er,partial_orth,400,19,ns,0.2 and above,23,23
+hub,dominance,20,0,glasso,below 0.1,7,0
+hub,dominance,20,0,glasso,0.1 to 0.2,8,2
+hub,dominance,20,0,glasso,0.2 and above,21,12
+hub,dominance,20,0,ns,below 0.1,7,0
+hub,dominance,20,0,ns,0.1 to 0.2,8,1
+hub,dominance,20,0,ns,0.2 and above,21,10
+hub,dominance,20,1,glasso,below 0.1,7,1
+hub,dominance,20,1,glasso,0.1 to 0.2,8,2
+hub,dominance,20,1,glasso,0.2 and above,21,14
+hub,dominance,20,1,ns,below 0.1,7,1
+hub,dominance,20,1,ns,0.1 to 0.2,8,0
+hub,dominance,20,1,ns,0.2 and above,21,11
+hub,dominance,20,2,glasso,below 0.1,7,0
+hub,dominance,20,2,glasso,0.1 to 0.2,8,2
+hub,dominance,20,2,glasso,0.2 and above,21,12
+hub,dominance,20,2,ns,below 0.1,7,0
+hub,dominance,20,2,ns,0.1 to 0.2,8,0
+hub,dominance,20,2,ns,0.2 and above,21,9
+hub,dominance,20,3,glasso,below 0.1,7,1
+hub,dominance,20,3,glasso,0.1 to 0.2,8,1
+hub,dominance,20,3,glasso,0.2 and above,21,12
+hub,dominance,20,3,ns,below 0.1,7,0
+hub,dominance,20,3,ns,0.1 to 0.2,8,0
+hub,dominance,20,3,ns,0.2 and above,21,8
+hub,dominance,20,4,glasso,below 0.1,7,1
+hub,dominance,20,4,glasso,0.1 to 0.2,8,0
+hub,dominance,20,4,glasso,0.2 and above,21,14
+hub,dominance,20,4,ns,below 0.1,7,1
+hub,dominance,20,4,ns,0.1 to 0.2,8,1
+hub,dominance,20,4,ns,0.2 and above,21,10
+hub,dominance,20,5,glasso,below 0.1,7,1
+hub,dominance,20,5,glasso,0.1 to 0.2,8,1
+hub,dominance,20,5,glasso,0.2 and above,21,16
+hub,dominance,20,5,ns,below 0.1,7,0
+hub,dominance,20,5,ns,0.1 to 0.2,8,1
+hub,dominance,20,5,ns,0.2 and above,21,10
+hub,dominance,20,6,glasso,below 0.1,7,0
+hub,dominance,20,6,glasso,0.1 to 0.2,8,0
+hub,dominance,20,6,glasso,0.2 and above,21,15
+hub,dominance,20,6,ns,below 0.1,7,0
+hub,dominance,20,6,ns,0.1 to 0.2,8,0
+hub,dominance,20,6,ns,0.2 and above,21,5
+hub,dominance,20,7,glasso,below 0.1,7,0
+hub,dominance,20,7,glasso,0.1 to 0.2,8,2
+hub,dominance,20,7,glasso,0.2 and above,21,16
+hub,dominance,20,7,ns,below 0.1,7,0
+hub,dominance,20,7,ns,0.1 to 0.2,8,0
+hub,dominance,20,7,ns,0.2 and above,21,15
+hub,dominance,20,8,glasso,below 0.1,7,2
+hub,dominance,20,8,glasso,0.1 to 0.2,8,0
+hub,dominance,20,8,glasso,0.2 and above,21,13
+hub,dominance,20,8,ns,below 0.1,7,0
+hub,dominance,20,8,ns,0.1 to 0.2,8,0
+hub,dominance,20,8,ns,0.2 and above,21,9
+hub,dominance,20,9,glasso,below 0.1,7,0
+hub,dominance,20,9,glasso,0.1 to 0.2,8,1
+hub,dominance,20,9,glasso,0.2 and above,21,13
+hub,dominance,20,9,ns,below 0.1,7,0
+hub,dominance,20,9,ns,0.1 to 0.2,8,0
+hub,dominance,20,9,ns,0.2 and above,21,11
+hub,dominance,20,10,glasso,below 0.1,7,0
+hub,dominance,20,10,glasso,0.1 to 0.2,8,1
+hub,dominance,20,10,glasso,0.2 and above,21,7
+hub,dominance,20,10,ns,below 0.1,7,0
+hub,dominance,20,10,ns,0.1 to 0.2,8,0
+hub,dominance,20,10,ns,0.2 and above,21,10
+hub,dominance,20,11,glasso,below 0.1,7,3
+hub,dominance,20,11,glasso,0.1 to 0.2,8,1
+hub,dominance,20,11,glasso,0.2 and above,21,12
+hub,dominance,20,11,ns,below 0.1,7,2
+hub,dominance,20,11,ns,0.1 to 0.2,8,1
+hub,dominance,20,11,ns,0.2 and above,21,8
+hub,dominance,20,12,glasso,below 0.1,7,1
+hub,dominance,20,12,glasso,0.1 to 0.2,8,1
+hub,dominance,20,12,glasso,0.2 and above,21,14
+hub,dominance,20,12,ns,below 0.1,7,0
+hub,dominance,20,12,ns,0.1 to 0.2,8,1
+hub,dominance,20,12,ns,0.2 and above,21,11
+hub,dominance,20,13,glasso,below 0.1,7,1
+hub,dominance,20,13,glasso,0.1 to 0.2,8,1
+hub,dominance,20,13,glasso,0.2 and above,21,10
+hub,dominance,20,13,ns,below 0.1,7,1
+hub,dominance,20,13,ns,0.1 to 0.2,8,0
+hub,dominance,20,13,ns,0.2 and above,21,6
+hub,dominance,20,14,glasso,below 0.1,7,0
+hub,dominance,20,14,glasso,0.1 to 0.2,8,0
+hub,dominance,20,14,glasso,0.2 and above,21,11
+hub,dominance,20,14,ns,below 0.1,7,0
+hub,dominance,20,14,ns,0.1 to 0.2,8,0
+hub,dominance,20,14,ns,0.2 and above,21,9
+hub,dominance,20,15,glasso,below 0.1,7,0
+hub,dominance,20,15,glasso,0.1 to 0.2,8,1
+hub,dominance,20,15,glasso,0.2 and above,21,9
+hub,dominance,20,15,ns,below 0.1,7,0
+hub,dominance,20,15,ns,0.1 to 0.2,8,1
+hub,dominance,20,15,ns,0.2 and above,21,9
+hub,dominance,20,16,glasso,below 0.1,7,1
+hub,dominance,20,16,glasso,0.1 to 0.2,8,0
+hub,dominance,20,16,glasso,0.2 and above,21,11
+hub,dominance,20,16,ns,below 0.1,7,0
+hub,dominance,20,16,ns,0.1 to 0.2,8,1
+hub,dominance,20,16,ns,0.2 and above,21,12
+hub,dominance,20,17,glasso,below 0.1,7,1
+hub,dominance,20,17,glasso,0.1 to 0.2,8,1
+hub,dominance,20,17,glasso,0.2 and above,21,9
+hub,dominance,20,17,ns,below 0.1,7,0
+hub,dominance,20,17,ns,0.1 to 0.2,8,1
+hub,dominance,20,17,ns,0.2 and above,21,5
+hub,dominance,20,18,glasso,below 0.1,7,0
+hub,dominance,20,18,glasso,0.1 to 0.2,8,1
+hub,dominance,20,18,glasso,0.2 and above,21,13
+hub,dominance,20,18,ns,below 0.1,7,0
+hub,dominance,20,18,ns,0.1 to 0.2,8,1
+hub,dominance,20,18,ns,0.2 and above,21,11
+hub,dominance,20,19,glasso,below 0.1,7,0
+hub,dominance,20,19,glasso,0.1 to 0.2,8,0
+hub,dominance,20,19,glasso,0.2 and above,21,13
+hub,dominance,20,19,ns,below 0.1,7,0
+hub,dominance,20,19,ns,0.1 to 0.2,8,0
+hub,dominance,20,19,ns,0.2 and above,21,9
+hub,dominance,100,0,glasso,below 0.1,7,0
+hub,dominance,100,0,glasso,0.1 to 0.2,8,3
+hub,dominance,100,0,glasso,0.2 and above,21,20
+hub,dominance,100,0,ns,below 0.1,7,0
+hub,dominance,100,0,ns,0.1 to 0.2,8,3
+hub,dominance,100,0,ns,0.2 and above,21,20
+hub,dominance,100,1,glasso,below 0.1,7,0
+hub,dominance,100,1,glasso,0.1 to 0.2,8,3
+hub,dominance,100,1,glasso,0.2 and above,21,20
+hub,dominance,100,1,ns,below 0.1,7,0
+hub,dominance,100,1,ns,0.1 to 0.2,8,3
+hub,dominance,100,1,ns,0.2 and above,21,20
+hub,dominance,100,2,glasso,below 0.1,7,1
+hub,dominance,100,2,glasso,0.1 to 0.2,8,5
+hub,dominance,100,2,glasso,0.2 and above,21,21
+hub,dominance,100,2,ns,below 0.1,7,0
+hub,dominance,100,2,ns,0.1 to 0.2,8,4
+hub,dominance,100,2,ns,0.2 and above,21,21
+hub,dominance,100,3,glasso,below 0.1,7,1
+hub,dominance,100,3,glasso,0.1 to 0.2,8,2
+hub,dominance,100,3,glasso,0.2 and above,21,21
+hub,dominance,100,3,ns,below 0.1,7,0
+hub,dominance,100,3,ns,0.1 to 0.2,8,0
+hub,dominance,100,3,ns,0.2 and above,21,21
+hub,dominance,100,4,glasso,below 0.1,7,0
+hub,dominance,100,4,glasso,0.1 to 0.2,8,4
+hub,dominance,100,4,glasso,0.2 and above,21,21
+hub,dominance,100,4,ns,below 0.1,7,0
+hub,dominance,100,4,ns,0.1 to 0.2,8,3
+hub,dominance,100,4,ns,0.2 and above,21,20
+hub,dominance,100,5,glasso,below 0.1,7,0
+hub,dominance,100,5,glasso,0.1 to 0.2,8,2
+hub,dominance,100,5,glasso,0.2 and above,21,21
+hub,dominance,100,5,ns,below 0.1,7,0
+hub,dominance,100,5,ns,0.1 to 0.2,8,2
+hub,dominance,100,5,ns,0.2 and above,21,20
+hub,dominance,100,6,glasso,below 0.1,7,2
+hub,dominance,100,6,glasso,0.1 to 0.2,8,6
+hub,dominance,100,6,glasso,0.2 and above,21,20
+hub,dominance,100,6,ns,below 0.1,7,0
+hub,dominance,100,6,ns,0.1 to 0.2,8,4
+hub,dominance,100,6,ns,0.2 and above,21,18
+hub,dominance,100,7,glasso,below 0.1,7,0
+hub,dominance,100,7,glasso,0.1 to 0.2,8,3
+hub,dominance,100,7,glasso,0.2 and above,21,20
+hub,dominance,100,7,ns,below 0.1,7,0
+hub,dominance,100,7,ns,0.1 to 0.2,8,2
+hub,dominance,100,7,ns,0.2 and above,21,20
+hub,dominance,100,8,glasso,below 0.1,7,0
+hub,dominance,100,8,glasso,0.1 to 0.2,8,2
+hub,dominance,100,8,glasso,0.2 and above,21,20
+hub,dominance,100,8,ns,below 0.1,7,0
+hub,dominance,100,8,ns,0.1 to 0.2,8,2
+hub,dominance,100,8,ns,0.2 and above,21,20
+hub,dominance,100,9,glasso,below 0.1,7,1
+hub,dominance,100,9,glasso,0.1 to 0.2,8,2
+hub,dominance,100,9,glasso,0.2 and above,21,20
+hub,dominance,100,9,ns,below 0.1,7,0
+hub,dominance,100,9,ns,0.1 to 0.2,8,2
+hub,dominance,100,9,ns,0.2 and above,21,18
+hub,dominance,100,10,glasso,below 0.1,7,0
+hub,dominance,100,10,glasso,0.1 to 0.2,8,4
+hub,dominance,100,10,glasso,0.2 and above,21,20
+hub,dominance,100,10,ns,below 0.1,7,0
+hub,dominance,100,10,ns,0.1 to 0.2,8,4
+hub,dominance,100,10,ns,0.2 and above,21,19
+hub,dominance,100,11,glasso,below 0.1,7,0
+hub,dominance,100,11,glasso,0.1 to 0.2,8,4
+hub,dominance,100,11,glasso,0.2 and above,21,20
+hub,dominance,100,11,ns,below 0.1,7,0
+hub,dominance,100,11,ns,0.1 to 0.2,8,1
+hub,dominance,100,11,ns,0.2 and above,21,20
+hub,dominance,100,12,glasso,below 0.1,7,2
+hub,dominance,100,12,glasso,0.1 to 0.2,8,3
+hub,dominance,100,12,glasso,0.2 and above,21,20
+hub,dominance,100,12,ns,below 0.1,7,2
+hub,dominance,100,12,ns,0.1 to 0.2,8,3
+hub,dominance,100,12,ns,0.2 and above,21,20
+hub,dominance,100,13,glasso,below 0.1,7,2
+hub,dominance,100,13,glasso,0.1 to 0.2,8,2
+hub,dominance,100,13,glasso,0.2 and above,21,20
+hub,dominance,100,13,ns,below 0.1,7,0
+hub,dominance,100,13,ns,0.1 to 0.2,8,1
+hub,dominance,100,13,ns,0.2 and above,21,19
+hub,dominance,100,14,glasso,below 0.1,7,0
+hub,dominance,100,14,glasso,0.1 to 0.2,8,2
+hub,dominance,100,14,glasso,0.2 and above,21,21
+hub,dominance,100,14,ns,below 0.1,7,0
+hub,dominance,100,14,ns,0.1 to 0.2,8,2
+hub,dominance,100,14,ns,0.2 and above,21,20
+hub,dominance,100,15,glasso,below 0.1,7,2
+hub,dominance,100,15,glasso,0.1 to 0.2,8,2
+hub,dominance,100,15,glasso,0.2 and above,21,21
+hub,dominance,100,15,ns,below 0.1,7,0
+hub,dominance,100,15,ns,0.1 to 0.2,8,2
+hub,dominance,100,15,ns,0.2 and above,21,20
+hub,dominance,100,16,glasso,below 0.1,7,0
+hub,dominance,100,16,glasso,0.1 to 0.2,8,4
+hub,dominance,100,16,glasso,0.2 and above,21,20
+hub,dominance,100,16,ns,below 0.1,7,0
+hub,dominance,100,16,ns,0.1 to 0.2,8,3
+hub,dominance,100,16,ns,0.2 and above,21,20
+hub,dominance,100,17,glasso,below 0.1,7,2
+hub,dominance,100,17,glasso,0.1 to 0.2,8,5
+hub,dominance,100,17,glasso,0.2 and above,21,20
+hub,dominance,100,17,ns,below 0.1,7,0
+hub,dominance,100,17,ns,0.1 to 0.2,8,3
+hub,dominance,100,17,ns,0.2 and above,21,21
+hub,dominance,100,18,glasso,below 0.1,7,1
+hub,dominance,100,18,glasso,0.1 to 0.2,8,3
+hub,dominance,100,18,glasso,0.2 and above,21,21
+hub,dominance,100,18,ns,below 0.1,7,1
+hub,dominance,100,18,ns,0.1 to 0.2,8,0
+hub,dominance,100,18,ns,0.2 and above,21,20
+hub,dominance,100,19,glasso,below 0.1,7,0
+hub,dominance,100,19,glasso,0.1 to 0.2,8,3
+hub,dominance,100,19,glasso,0.2 and above,21,21
+hub,dominance,100,19,ns,below 0.1,7,0
+hub,dominance,100,19,ns,0.1 to 0.2,8,3
+hub,dominance,100,19,ns,0.2 and above,21,21
+hub,dominance,400,0,glasso,below 0.1,7,0
+hub,dominance,400,0,glasso,0.1 to 0.2,8,8
+hub,dominance,400,0,glasso,0.2 and above,21,21
+hub,dominance,400,0,ns,below 0.1,7,0
+hub,dominance,400,0,ns,0.1 to 0.2,8,8
+hub,dominance,400,0,ns,0.2 and above,21,21
+hub,dominance,400,1,glasso,below 0.1,7,0
+hub,dominance,400,1,glasso,0.1 to 0.2,8,6
+hub,dominance,400,1,glasso,0.2 and above,21,21
+hub,dominance,400,1,ns,below 0.1,7,0
+hub,dominance,400,1,ns,0.1 to 0.2,8,6
+hub,dominance,400,1,ns,0.2 and above,21,21
+hub,dominance,400,2,glasso,below 0.1,7,1
+hub,dominance,400,2,glasso,0.1 to 0.2,8,8
+hub,dominance,400,2,glasso,0.2 and above,21,21
+hub,dominance,400,2,ns,below 0.1,7,1
+hub,dominance,400,2,ns,0.1 to 0.2,8,6
+hub,dominance,400,2,ns,0.2 and above,21,21
+hub,dominance,400,3,glasso,below 0.1,7,1
+hub,dominance,400,3,glasso,0.1 to 0.2,8,8
+hub,dominance,400,3,glasso,0.2 and above,21,21
+hub,dominance,400,3,ns,below 0.1,7,1
+hub,dominance,400,3,ns,0.1 to 0.2,8,7
+hub,dominance,400,3,ns,0.2 and above,21,21
+hub,dominance,400,4,glasso,below 0.1,7,1
+hub,dominance,400,4,glasso,0.1 to 0.2,8,5
+hub,dominance,400,4,glasso,0.2 and above,21,21
+hub,dominance,400,4,ns,below 0.1,7,1
+hub,dominance,400,4,ns,0.1 to 0.2,8,7
+hub,dominance,400,4,ns,0.2 and above,21,21
+hub,dominance,400,5,glasso,below 0.1,7,1
+hub,dominance,400,5,glasso,0.1 to 0.2,8,8
+hub,dominance,400,5,glasso,0.2 and above,21,21
+hub,dominance,400,5,ns,below 0.1,7,1
+hub,dominance,400,5,ns,0.1 to 0.2,8,7
+hub,dominance,400,5,ns,0.2 and above,21,21
+hub,dominance,400,6,glasso,below 0.1,7,1
+hub,dominance,400,6,glasso,0.1 to 0.2,8,7
+hub,dominance,400,6,glasso,0.2 and above,21,21
+hub,dominance,400,6,ns,below 0.1,7,1
+hub,dominance,400,6,ns,0.1 to 0.2,8,5
+hub,dominance,400,6,ns,0.2 and above,21,21
+hub,dominance,400,7,glasso,below 0.1,7,1
+hub,dominance,400,7,glasso,0.1 to 0.2,8,8
+hub,dominance,400,7,glasso,0.2 and above,21,21
+hub,dominance,400,7,ns,below 0.1,7,2
+hub,dominance,400,7,ns,0.1 to 0.2,8,7
+hub,dominance,400,7,ns,0.2 and above,21,21
+hub,dominance,400,8,glasso,below 0.1,7,2
+hub,dominance,400,8,glasso,0.1 to 0.2,8,6
+hub,dominance,400,8,glasso,0.2 and above,21,21
+hub,dominance,400,8,ns,below 0.1,7,0
+hub,dominance,400,8,ns,0.1 to 0.2,8,5
+hub,dominance,400,8,ns,0.2 and above,21,21
+hub,dominance,400,9,glasso,below 0.1,7,2
+hub,dominance,400,9,glasso,0.1 to 0.2,8,5
+hub,dominance,400,9,glasso,0.2 and above,21,21
+hub,dominance,400,9,ns,below 0.1,7,2
+hub,dominance,400,9,ns,0.1 to 0.2,8,5
+hub,dominance,400,9,ns,0.2 and above,21,21
+hub,dominance,400,10,glasso,below 0.1,7,2
+hub,dominance,400,10,glasso,0.1 to 0.2,8,7
+hub,dominance,400,10,glasso,0.2 and above,21,21
+hub,dominance,400,10,ns,below 0.1,7,2
+hub,dominance,400,10,ns,0.1 to 0.2,8,7
+hub,dominance,400,10,ns,0.2 and above,21,21
+hub,dominance,400,11,glasso,below 0.1,7,1
+hub,dominance,400,11,glasso,0.1 to 0.2,8,8
+hub,dominance,400,11,glasso,0.2 and above,21,21
+hub,dominance,400,11,ns,below 0.1,7,1
+hub,dominance,400,11,ns,0.1 to 0.2,8,7
+hub,dominance,400,11,ns,0.2 and above,21,21
+hub,dominance,400,12,glasso,below 0.1,7,1
+hub,dominance,400,12,glasso,0.1 to 0.2,8,8
+hub,dominance,400,12,glasso,0.2 and above,21,21
+hub,dominance,400,12,ns,below 0.1,7,0
+hub,dominance,400,12,ns,0.1 to 0.2,8,8
+hub,dominance,400,12,ns,0.2 and above,21,21
+hub,dominance,400,13,glasso,below 0.1,7,2
+hub,dominance,400,13,glasso,0.1 to 0.2,8,6
+hub,dominance,400,13,glasso,0.2 and above,21,21
+hub,dominance,400,13,ns,below 0.1,7,2
+hub,dominance,400,13,ns,0.1 to 0.2,8,5
+hub,dominance,400,13,ns,0.2 and above,21,21
+hub,dominance,400,14,glasso,below 0.1,7,1
+hub,dominance,400,14,glasso,0.1 to 0.2,8,7
+hub,dominance,400,14,glasso,0.2 and above,21,21
+hub,dominance,400,14,ns,below 0.1,7,0
+hub,dominance,400,14,ns,0.1 to 0.2,8,7
+hub,dominance,400,14,ns,0.2 and above,21,21
+hub,dominance,400,15,glasso,below 0.1,7,3
+hub,dominance,400,15,glasso,0.1 to 0.2,8,6
+hub,dominance,400,15,glasso,0.2 and above,21,21
+hub,dominance,400,15,ns,below 0.1,7,2
+hub,dominance,400,15,ns,0.1 to 0.2,8,6
+hub,dominance,400,15,ns,0.2 and above,21,21
+hub,dominance,400,16,glasso,below 0.1,7,3
+hub,dominance,400,16,glasso,0.1 to 0.2,8,8
+hub,dominance,400,16,glasso,0.2 and above,21,21
+hub,dominance,400,16,ns,below 0.1,7,3
+hub,dominance,400,16,ns,0.1 to 0.2,8,6
+hub,dominance,400,16,ns,0.2 and above,21,21
+hub,dominance,400,17,glasso,below 0.1,7,1
+hub,dominance,400,17,glasso,0.1 to 0.2,8,7
+hub,dominance,400,17,glasso,0.2 and above,21,21
+hub,dominance,400,17,ns,below 0.1,7,0
+hub,dominance,400,17,ns,0.1 to 0.2,8,6
+hub,dominance,400,17,ns,0.2 and above,21,21
+hub,dominance,400,18,glasso,below 0.1,7,1
+hub,dominance,400,18,glasso,0.1 to 0.2,8,6
+hub,dominance,400,18,glasso,0.2 and above,21,21
+hub,dominance,400,18,ns,below 0.1,7,1
+hub,dominance,400,18,ns,0.1 to 0.2,8,7
+hub,dominance,400,18,ns,0.2 and above,21,21
+hub,dominance,400,19,glasso,below 0.1,7,1
+hub,dominance,400,19,glasso,0.1 to 0.2,8,7
+hub,dominance,400,19,glasso,0.2 and above,21,21
+hub,dominance,400,19,ns,below 0.1,7,1
+hub,dominance,400,19,ns,0.1 to 0.2,8,7
+hub,dominance,400,19,ns,0.2 and above,21,21
+hub,partial_orth,20,0,glasso,below 0.1,11,0
+hub,partial_orth,20,0,glasso,0.1 to 0.2,10,4
+hub,partial_orth,20,0,glasso,0.2 and above,15,8
+hub,partial_orth,20,0,ns,below 0.1,11,0
+hub,partial_orth,20,0,ns,0.1 to 0.2,10,3
+hub,partial_orth,20,0,ns,0.2 and above,15,4
+hub,partial_orth,20,1,glasso,below 0.1,11,1
+hub,partial_orth,20,1,glasso,0.1 to 0.2,10,1
+hub,partial_orth,20,1,glasso,0.2 and above,15,9
+hub,partial_orth,20,1,ns,below 0.1,11,0
+hub,partial_orth,20,1,ns,0.1 to 0.2,10,1
+hub,partial_orth,20,1,ns,0.2 and above,15,4
+hub,partial_orth,20,2,glasso,below 0.1,11,0
+hub,partial_orth,20,2,glasso,0.1 to 0.2,10,1
+hub,partial_orth,20,2,glasso,0.2 and above,15,8
+hub,partial_orth,20,2,ns,below 0.1,11,0
+hub,partial_orth,20,2,ns,0.1 to 0.2,10,0
+hub,partial_orth,20,2,ns,0.2 and above,15,5
+hub,partial_orth,20,3,glasso,below 0.1,11,0
+hub,partial_orth,20,3,glasso,0.1 to 0.2,10,3
+hub,partial_orth,20,3,glasso,0.2 and above,15,8
+hub,partial_orth,20,3,ns,below 0.1,11,1
+hub,partial_orth,20,3,ns,0.1 to 0.2,10,3
+hub,partial_orth,20,3,ns,0.2 and above,15,6
+hub,partial_orth,20,4,glasso,below 0.1,11,0
+hub,partial_orth,20,4,glasso,0.1 to 0.2,10,4
+hub,partial_orth,20,4,glasso,0.2 and above,15,10
+hub,partial_orth,20,4,ns,below 0.1,11,0
+hub,partial_orth,20,4,ns,0.1 to 0.2,10,0
+hub,partial_orth,20,4,ns,0.2 and above,15,8
+hub,partial_orth,20,5,glasso,below 0.1,11,0
+hub,partial_orth,20,5,glasso,0.1 to 0.2,10,4
+hub,partial_orth,20,5,glasso,0.2 and above,15,9
+hub,partial_orth,20,5,ns,below 0.1,11,0
+hub,partial_orth,20,5,ns,0.1 to 0.2,10,1
+hub,partial_orth,20,5,ns,0.2 and above,15,7
+hub,partial_orth,20,6,glasso,below 0.1,11,1
+hub,partial_orth,20,6,glasso,0.1 to 0.2,10,0
+hub,partial_orth,20,6,glasso,0.2 and above,15,10
+hub,partial_orth,20,6,ns,below 0.1,11,0
+hub,partial_orth,20,6,ns,0.1 to 0.2,10,0
+hub,partial_orth,20,6,ns,0.2 and above,15,7
+hub,partial_orth,20,7,glasso,below 0.1,11,1
+hub,partial_orth,20,7,glasso,0.1 to 0.2,10,3
+hub,partial_orth,20,7,glasso,0.2 and above,15,11
+hub,partial_orth,20,7,ns,below 0.1,11,0
+hub,partial_orth,20,7,ns,0.1 to 0.2,10,1
+hub,partial_orth,20,7,ns,0.2 and above,15,8
+hub,partial_orth,20,8,glasso,below 0.1,11,0
+hub,partial_orth,20,8,glasso,0.1 to 0.2,10,2
+hub,partial_orth,20,8,glasso,0.2 and above,15,10
+hub,partial_orth,20,8,ns,below 0.1,11,0
+hub,partial_orth,20,8,ns,0.1 to 0.2,10,3
+hub,partial_orth,20,8,ns,0.2 and above,15,5
+hub,partial_orth,20,9,glasso,below 0.1,11,0
+hub,partial_orth,20,9,glasso,0.1 to 0.2,10,1
+hub,partial_orth,20,9,glasso,0.2 and above,15,4
+hub,partial_orth,20,9,ns,below 0.1,11,1
+hub,partial_orth,20,9,ns,0.1 to 0.2,10,1
+hub,partial_orth,20,9,ns,0.2 and above,15,3
+hub,partial_orth,20,10,glasso,below 0.1,11,0
+hub,partial_orth,20,10,glasso,0.1 to 0.2,10,0
+hub,partial_orth,20,10,glasso,0.2 and above,15,10
+hub,partial_orth,20,10,ns,below 0.1,11,0
+hub,partial_orth,20,10,ns,0.1 to 0.2,10,0
+hub,partial_orth,20,10,ns,0.2 and above,15,6
+hub,partial_orth,20,11,glasso,below 0.1,11,0
+hub,partial_orth,20,11,glasso,0.1 to 0.2,10,2
+hub,partial_orth,20,11,glasso,0.2 and above,15,6
+hub,partial_orth,20,11,ns,below 0.1,11,0
+hub,partial_orth,20,11,ns,0.1 to 0.2,10,2
+hub,partial_orth,20,11,ns,0.2 and above,15,3
+hub,partial_orth,20,12,glasso,below 0.1,11,0
+hub,partial_orth,20,12,glasso,0.1 to 0.2,10,1
+hub,partial_orth,20,12,glasso,0.2 and above,15,8
+hub,partial_orth,20,12,ns,below 0.1,11,0
+hub,partial_orth,20,12,ns,0.1 to 0.2,10,0
+hub,partial_orth,20,12,ns,0.2 and above,15,4
+hub,partial_orth,20,13,glasso,below 0.1,11,0
+hub,partial_orth,20,13,glasso,0.1 to 0.2,10,0
+hub,partial_orth,20,13,glasso,0.2 and above,15,7
+hub,partial_orth,20,13,ns,below 0.1,11,0
+hub,partial_orth,20,13,ns,0.1 to 0.2,10,0
+hub,partial_orth,20,13,ns,0.2 and above,15,5
+hub,partial_orth,20,14,glasso,below 0.1,11,0
+hub,partial_orth,20,14,glasso,0.1 to 0.2,10,1
+hub,partial_orth,20,14,glasso,0.2 and above,15,9
+hub,partial_orth,20,14,ns,below 0.1,11,0
+hub,partial_orth,20,14,ns,0.1 to 0.2,10,1
+hub,partial_orth,20,14,ns,0.2 and above,15,6
+hub,partial_orth,20,15,glasso,below 0.1,11,0
+hub,partial_orth,20,15,glasso,0.1 to 0.2,10,1
+hub,partial_orth,20,15,glasso,0.2 and above,15,8
+hub,partial_orth,20,15,ns,below 0.1,11,0
+hub,partial_orth,20,15,ns,0.1 to 0.2,10,1
+hub,partial_orth,20,15,ns,0.2 and above,15,7
+hub,partial_orth,20,16,glasso,below 0.1,11,0
+hub,partial_orth,20,16,glasso,0.1 to 0.2,10,1
+hub,partial_orth,20,16,glasso,0.2 and above,15,9
+hub,partial_orth,20,16,ns,below 0.1,11,0
+hub,partial_orth,20,16,ns,0.1 to 0.2,10,0
+hub,partial_orth,20,16,ns,0.2 and above,15,7
+hub,partial_orth,20,17,glasso,below 0.1,11,1
+hub,partial_orth,20,17,glasso,0.1 to 0.2,10,2
+hub,partial_orth,20,17,glasso,0.2 and above,15,6
+hub,partial_orth,20,17,ns,below 0.1,11,1
+hub,partial_orth,20,17,ns,0.1 to 0.2,10,0
+hub,partial_orth,20,17,ns,0.2 and above,15,3
+hub,partial_orth,20,18,glasso,below 0.1,11,0
+hub,partial_orth,20,18,glasso,0.1 to 0.2,10,3
+hub,partial_orth,20,18,glasso,0.2 and above,15,12
+hub,partial_orth,20,18,ns,below 0.1,11,0
+hub,partial_orth,20,18,ns,0.1 to 0.2,10,2
+hub,partial_orth,20,18,ns,0.2 and above,15,5
+hub,partial_orth,20,19,glasso,below 0.1,11,0
+hub,partial_orth,20,19,glasso,0.1 to 0.2,10,4
+hub,partial_orth,20,19,glasso,0.2 and above,15,11
+hub,partial_orth,20,19,ns,below 0.1,11,0
+hub,partial_orth,20,19,ns,0.1 to 0.2,10,1
+hub,partial_orth,20,19,ns,0.2 and above,15,8
+hub,partial_orth,100,0,glasso,below 0.1,11,1
+hub,partial_orth,100,0,glasso,0.1 to 0.2,10,5
+hub,partial_orth,100,0,glasso,0.2 and above,15,15
+hub,partial_orth,100,0,ns,below 0.1,11,0
+hub,partial_orth,100,0,ns,0.1 to 0.2,10,2
+hub,partial_orth,100,0,ns,0.2 and above,15,15
+hub,partial_orth,100,1,glasso,below 0.1,11,2
+hub,partial_orth,100,1,glasso,0.1 to 0.2,10,4
+hub,partial_orth,100,1,glasso,0.2 and above,15,13
+hub,partial_orth,100,1,ns,below 0.1,11,0
+hub,partial_orth,100,1,ns,0.1 to 0.2,10,2
+hub,partial_orth,100,1,ns,0.2 and above,15,12
+hub,partial_orth,100,2,glasso,below 0.1,11,0
+hub,partial_orth,100,2,glasso,0.1 to 0.2,10,3
+hub,partial_orth,100,2,glasso,0.2 and above,15,15
+hub,partial_orth,100,2,ns,below 0.1,11,0
+hub,partial_orth,100,2,ns,0.1 to 0.2,10,2
+hub,partial_orth,100,2,ns,0.2 and above,15,14
+hub,partial_orth,100,3,glasso,below 0.1,11,0
+hub,partial_orth,100,3,glasso,0.1 to 0.2,10,3
+hub,partial_orth,100,3,glasso,0.2 and above,15,15
+hub,partial_orth,100,3,ns,below 0.1,11,0
+hub,partial_orth,100,3,ns,0.1 to 0.2,10,2
+hub,partial_orth,100,3,ns,0.2 and above,15,14
+hub,partial_orth,100,4,glasso,below 0.1,11,1
+hub,partial_orth,100,4,glasso,0.1 to 0.2,10,5
+hub,partial_orth,100,4,glasso,0.2 and above,15,14
+hub,partial_orth,100,4,ns,below 0.1,11,0
+hub,partial_orth,100,4,ns,0.1 to 0.2,10,3
+hub,partial_orth,100,4,ns,0.2 and above,15,12
+hub,partial_orth,100,5,glasso,below 0.1,11,0
+hub,partial_orth,100,5,glasso,0.1 to 0.2,10,5
+hub,partial_orth,100,5,glasso,0.2 and above,15,15
+hub,partial_orth,100,5,ns,below 0.1,11,0
+hub,partial_orth,100,5,ns,0.1 to 0.2,10,3
+hub,partial_orth,100,5,ns,0.2 and above,15,15
+hub,partial_orth,100,6,glasso,below 0.1,11,3
+hub,partial_orth,100,6,glasso,0.1 to 0.2,10,4
+hub,partial_orth,100,6,glasso,0.2 and above,15,14
+hub,partial_orth,100,6,ns,below 0.1,11,2
+hub,partial_orth,100,6,ns,0.1 to 0.2,10,2
+hub,partial_orth,100,6,ns,0.2 and above,15,14
+hub,partial_orth,100,7,glasso,below 0.1,11,0
+hub,partial_orth,100,7,glasso,0.1 to 0.2,10,4
+hub,partial_orth,100,7,glasso,0.2 and above,15,14
+hub,partial_orth,100,7,ns,below 0.1,11,0
+hub,partial_orth,100,7,ns,0.1 to 0.2,10,3
+hub,partial_orth,100,7,ns,0.2 and above,15,13
+hub,partial_orth,100,8,glasso,below 0.1,11,0
+hub,partial_orth,100,8,glasso,0.1 to 0.2,10,5
+hub,partial_orth,100,8,glasso,0.2 and above,15,13
+hub,partial_orth,100,8,ns,below 0.1,11,0
+hub,partial_orth,100,8,ns,0.1 to 0.2,10,5
+hub,partial_orth,100,8,ns,0.2 and above,15,13
+hub,partial_orth,100,9,glasso,below 0.1,11,0
+hub,partial_orth,100,9,glasso,0.1 to 0.2,10,4
+hub,partial_orth,100,9,glasso,0.2 and above,15,15
+hub,partial_orth,100,9,ns,below 0.1,11,0
+hub,partial_orth,100,9,ns,0.1 to 0.2,10,1
+hub,partial_orth,100,9,ns,0.2 and above,15,13
+hub,partial_orth,100,10,glasso,below 0.1,11,0
+hub,partial_orth,100,10,glasso,0.1 to 0.2,10,5
+hub,partial_orth,100,10,glasso,0.2 and above,15,14
+hub,partial_orth,100,10,ns,below 0.1,11,0
+hub,partial_orth,100,10,ns,0.1 to 0.2,10,3
+hub,partial_orth,100,10,ns,0.2 and above,15,14
+hub,partial_orth,100,11,glasso,below 0.1,11,1
+hub,partial_orth,100,11,glasso,0.1 to 0.2,10,3
+hub,partial_orth,100,11,glasso,0.2 and above,15,13
+hub,partial_orth,100,11,ns,below 0.1,11,0
+hub,partial_orth,100,11,ns,0.1 to 0.2,10,3
+hub,partial_orth,100,11,ns,0.2 and above,15,13
+hub,partial_orth,100,12,glasso,below 0.1,11,0
+hub,partial_orth,100,12,glasso,0.1 to 0.2,10,3
+hub,partial_orth,100,12,glasso,0.2 and above,15,15
+hub,partial_orth,100,12,ns,below 0.1,11,0
+hub,partial_orth,100,12,ns,0.1 to 0.2,10,2
+hub,partial_orth,100,12,ns,0.2 and above,15,14
+hub,partial_orth,100,13,glasso,below 0.1,11,1
+hub,partial_orth,100,13,glasso,0.1 to 0.2,10,6
+hub,partial_orth,100,13,glasso,0.2 and above,15,13
+hub,partial_orth,100,13,ns,below 0.1,11,0
+hub,partial_orth,100,13,ns,0.1 to 0.2,10,5
+hub,partial_orth,100,13,ns,0.2 and above,15,12
+hub,partial_orth,100,14,glasso,below 0.1,11,1
+hub,partial_orth,100,14,glasso,0.1 to 0.2,10,4
+hub,partial_orth,100,14,glasso,0.2 and above,15,14
+hub,partial_orth,100,14,ns,below 0.1,11,0
+hub,partial_orth,100,14,ns,0.1 to 0.2,10,3
+hub,partial_orth,100,14,ns,0.2 and above,15,14
+hub,partial_orth,100,15,glasso,below 0.1,11,2
+hub,partial_orth,100,15,glasso,0.1 to 0.2,10,4
+hub,partial_orth,100,15,glasso,0.2 and above,15,14
+hub,partial_orth,100,15,ns,below 0.1,11,1
+hub,partial_orth,100,15,ns,0.1 to 0.2,10,3
+hub,partial_orth,100,15,ns,0.2 and above,15,14
+hub,partial_orth,100,16,glasso,below 0.1,11,0
+hub,partial_orth,100,16,glasso,0.1 to 0.2,10,4
+hub,partial_orth,100,16,glasso,0.2 and above,15,14
+hub,partial_orth,100,16,ns,below 0.1,11,0
+hub,partial_orth,100,16,ns,0.1 to 0.2,10,1
+hub,partial_orth,100,16,ns,0.2 and above,15,13
+hub,partial_orth,100,17,glasso,below 0.1,11,0
+hub,partial_orth,100,17,glasso,0.1 to 0.2,10,3
+hub,partial_orth,100,17,glasso,0.2 and above,15,13
+hub,partial_orth,100,17,ns,below 0.1,11,0
+hub,partial_orth,100,17,ns,0.1 to 0.2,10,2
+hub,partial_orth,100,17,ns,0.2 and above,15,13
+hub,partial_orth,100,18,glasso,below 0.1,11,2
+hub,partial_orth,100,18,glasso,0.1 to 0.2,10,5
+hub,partial_orth,100,18,glasso,0.2 and above,15,12
+hub,partial_orth,100,18,ns,below 0.1,11,1
+hub,partial_orth,100,18,ns,0.1 to 0.2,10,3
+hub,partial_orth,100,18,ns,0.2 and above,15,12
+hub,partial_orth,100,19,glasso,below 0.1,11,0
+hub,partial_orth,100,19,glasso,0.1 to 0.2,10,3
+hub,partial_orth,100,19,glasso,0.2 and above,15,13
+hub,partial_orth,100,19,ns,below 0.1,11,0
+hub,partial_orth,100,19,ns,0.1 to 0.2,10,3
+hub,partial_orth,100,19,ns,0.2 and above,15,13
+hub,partial_orth,400,0,glasso,below 0.1,11,1
+hub,partial_orth,400,0,glasso,0.1 to 0.2,10,8
+hub,partial_orth,400,0,glasso,0.2 and above,15,15
+hub,partial_orth,400,0,ns,below 0.1,11,0
+hub,partial_orth,400,0,ns,0.1 to 0.2,10,9
+hub,partial_orth,400,0,ns,0.2 and above,15,15
+hub,partial_orth,400,1,glasso,below 0.1,11,1
+hub,partial_orth,400,1,glasso,0.1 to 0.2,10,6
+hub,partial_orth,400,1,glasso,0.2 and above,15,15
+hub,partial_orth,400,1,ns,below 0.1,11,0
+hub,partial_orth,400,1,ns,0.1 to 0.2,10,7
+hub,partial_orth,400,1,ns,0.2 and above,15,15
+hub,partial_orth,400,2,glasso,below 0.1,11,1
+hub,partial_orth,400,2,glasso,0.1 to 0.2,10,8
+hub,partial_orth,400,2,glasso,0.2 and above,15,15
+hub,partial_orth,400,2,ns,below 0.1,11,1
+hub,partial_orth,400,2,ns,0.1 to 0.2,10,7
+hub,partial_orth,400,2,ns,0.2 and above,15,15
+hub,partial_orth,400,3,glasso,below 0.1,11,1
+hub,partial_orth,400,3,glasso,0.1 to 0.2,10,8
+hub,partial_orth,400,3,glasso,0.2 and above,15,15
+hub,partial_orth,400,3,ns,below 0.1,11,1
+hub,partial_orth,400,3,ns,0.1 to 0.2,10,7
+hub,partial_orth,400,3,ns,0.2 and above,15,15
+hub,partial_orth,400,4,glasso,below 0.1,11,1
+hub,partial_orth,400,4,glasso,0.1 to 0.2,10,6
+hub,partial_orth,400,4,glasso,0.2 and above,15,15
+hub,partial_orth,400,4,ns,below 0.1,11,2
+hub,partial_orth,400,4,ns,0.1 to 0.2,10,7
+hub,partial_orth,400,4,ns,0.2 and above,15,15
+hub,partial_orth,400,5,glasso,below 0.1,11,1
+hub,partial_orth,400,5,glasso,0.1 to 0.2,10,10
+hub,partial_orth,400,5,glasso,0.2 and above,15,15
+hub,partial_orth,400,5,ns,below 0.1,11,1
+hub,partial_orth,400,5,ns,0.1 to 0.2,10,9
+hub,partial_orth,400,5,ns,0.2 and above,15,15
+hub,partial_orth,400,6,glasso,below 0.1,11,2
+hub,partial_orth,400,6,glasso,0.1 to 0.2,10,8
+hub,partial_orth,400,6,glasso,0.2 and above,15,15
+hub,partial_orth,400,6,ns,below 0.1,11,0
+hub,partial_orth,400,6,ns,0.1 to 0.2,10,7
+hub,partial_orth,400,6,ns,0.2 and above,15,15
+hub,partial_orth,400,7,glasso,below 0.1,11,1
+hub,partial_orth,400,7,glasso,0.1 to 0.2,10,7
+hub,partial_orth,400,7,glasso,0.2 and above,15,15
+hub,partial_orth,400,7,ns,below 0.1,11,3
+hub,partial_orth,400,7,ns,0.1 to 0.2,10,7
+hub,partial_orth,400,7,ns,0.2 and above,15,15
+hub,partial_orth,400,8,glasso,below 0.1,11,1
+hub,partial_orth,400,8,glasso,0.1 to 0.2,10,7
+hub,partial_orth,400,8,glasso,0.2 and above,15,15
+hub,partial_orth,400,8,ns,below 0.1,11,0
+hub,partial_orth,400,8,ns,0.1 to 0.2,10,9
+hub,partial_orth,400,8,ns,0.2 and above,15,15
+hub,partial_orth,400,9,glasso,below 0.1,11,1
+hub,partial_orth,400,9,glasso,0.1 to 0.2,10,7
+hub,partial_orth,400,9,glasso,0.2 and above,15,15
+hub,partial_orth,400,9,ns,below 0.1,11,0
+hub,partial_orth,400,9,ns,0.1 to 0.2,10,7
+hub,partial_orth,400,9,ns,0.2 and above,15,15
+hub,partial_orth,400,10,glasso,below 0.1,11,0
+hub,partial_orth,400,10,glasso,0.1 to 0.2,10,8
+hub,partial_orth,400,10,glasso,0.2 and above,15,15
+hub,partial_orth,400,10,ns,below 0.1,11,0
+hub,partial_orth,400,10,ns,0.1 to 0.2,10,9
+hub,partial_orth,400,10,ns,0.2 and above,15,15
+hub,partial_orth,400,11,glasso,below 0.1,11,0
+hub,partial_orth,400,11,glasso,0.1 to 0.2,10,6
+hub,partial_orth,400,11,glasso,0.2 and above,15,15
+hub,partial_orth,400,11,ns,below 0.1,11,1
+hub,partial_orth,400,11,ns,0.1 to 0.2,10,8
+hub,partial_orth,400,11,ns,0.2 and above,15,15
+hub,partial_orth,400,12,glasso,below 0.1,11,1
+hub,partial_orth,400,12,glasso,0.1 to 0.2,10,7
+hub,partial_orth,400,12,glasso,0.2 and above,15,15
+hub,partial_orth,400,12,ns,below 0.1,11,0
+hub,partial_orth,400,12,ns,0.1 to 0.2,10,8
+hub,partial_orth,400,12,ns,0.2 and above,15,15
+hub,partial_orth,400,13,glasso,below 0.1,11,1
+hub,partial_orth,400,13,glasso,0.1 to 0.2,10,6
+hub,partial_orth,400,13,glasso,0.2 and above,15,15
+hub,partial_orth,400,13,ns,below 0.1,11,1
+hub,partial_orth,400,13,ns,0.1 to 0.2,10,7
+hub,partial_orth,400,13,ns,0.2 and above,15,15
+hub,partial_orth,400,14,glasso,below 0.1,11,1
+hub,partial_orth,400,14,glasso,0.1 to 0.2,10,7
+hub,partial_orth,400,14,glasso,0.2 and above,15,14
+hub,partial_orth,400,14,ns,below 0.1,11,2
+hub,partial_orth,400,14,ns,0.1 to 0.2,10,7
+hub,partial_orth,400,14,ns,0.2 and above,15,15
+hub,partial_orth,400,15,glasso,below 0.1,11,3
+hub,partial_orth,400,15,glasso,0.1 to 0.2,10,7
+hub,partial_orth,400,15,glasso,0.2 and above,15,15
+hub,partial_orth,400,15,ns,below 0.1,11,1
+hub,partial_orth,400,15,ns,0.1 to 0.2,10,6
+hub,partial_orth,400,15,ns,0.2 and above,15,15
+hub,partial_orth,400,16,glasso,below 0.1,11,1
+hub,partial_orth,400,16,glasso,0.1 to 0.2,10,6
+hub,partial_orth,400,16,glasso,0.2 and above,15,15
+hub,partial_orth,400,16,ns,below 0.1,11,1
+hub,partial_orth,400,16,ns,0.1 to 0.2,10,6
+hub,partial_orth,400,16,ns,0.2 and above,15,15
+hub,partial_orth,400,17,glasso,below 0.1,11,1
+hub,partial_orth,400,17,glasso,0.1 to 0.2,10,6
+hub,partial_orth,400,17,glasso,0.2 and above,15,15
+hub,partial_orth,400,17,ns,below 0.1,11,0
+hub,partial_orth,400,17,ns,0.1 to 0.2,10,8
+hub,partial_orth,400,17,ns,0.2 and above,15,15
+hub,partial_orth,400,18,glasso,below 0.1,11,2
+hub,partial_orth,400,18,glasso,0.1 to 0.2,10,8
+hub,partial_orth,400,18,glasso,0.2 and above,15,15
+hub,partial_orth,400,18,ns,below 0.1,11,1
+hub,partial_orth,400,18,ns,0.1 to 0.2,10,8
+hub,partial_orth,400,18,ns,0.2 and above,15,15
+hub,partial_orth,400,19,glasso,below 0.1,11,2
+hub,partial_orth,400,19,glasso,0.1 to 0.2,10,8
+hub,partial_orth,400,19,glasso,0.2 and above,15,15
+hub,partial_orth,400,19,ns,below 0.1,11,1
+hub,partial_orth,400,19,ns,0.1 to 0.2,10,6
+hub,partial_orth,400,19,ns,0.2 and above,15,15

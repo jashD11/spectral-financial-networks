@@ -1,8 +1,8 @@
 """Figures, tables and numbers.tex for the report, from the CSV files in results/.
 
 Every number quoted in report/report.tex is a macro defined here or a cell of a table
-written here. Run after a_simulation.py, a_summary.py, a_why.py, b_nifty.py,
-laplacian_aside.py and check_sklearn.py.
+written here. Run after a_simulation.py, a_summary.py, a_why.py, b_lambda.py,
+b_nifty.py, c2_matched.py, laplacian_aside.py and check_sklearn.py.
 """
 import os
 
@@ -25,7 +25,6 @@ NET = {"er": "Erd\\H{o}s-R\\'enyi", "hub": "Hub"}
 NET_PLAIN = {"er": "Erdos-Renyi", "hub": "Hub"}
 QM = {"dominance": "dominance", "partial_orth": "partial orth."}
 SHORT = {"Financials": "Fin.", "Materials": "Mat.", "Consumer": "Cons.", "Industrials": "Ind.", "Telecom": "Tel."}
-COMMENTED_NEGATIVE = ("ONGC", "ASIANPAINT")   # the negative edge discussed in the text
 SETTINGS = [(n, m) for n in ("er", "hub") for m in ("dominance", "partial_orth")]
 
 plt.rcParams.update({"font.size": 7, "font.family": "serif", "axes.edgecolor": "#c3c2b7", "axes.linewidth": 0.6,
@@ -82,19 +81,29 @@ def fig_roc(grid):
 
 
 def tab_truth(truth):
-    t = truth.groupby(["network", "q_method"]).agg(e=("true_edges", "mean"), lb=("lmin_before", "median"), la=("lmin_after", "median"),
-                                                   q1=("q_min", "median"), q2=("q_median", "median"), q3=("q_max", "median"))
+    """One Q per setting (handout v2), read straight from the generator with Q_SEED."""
+    import a_simulation as a
+    import generators as g
+    from common import edges_of
+    if truth.groupby(["network", "q_method"]).true_edges.nunique().max() != 1:
+        raise SystemExit("a_truth.csv has more than one Q per setting")
+    iu = edges_of(a.P)
     lines = [r"\begin{tabular}{llrrrrrr}", r"\toprule",
-             r"network & $Q$ method & edges & $\lambda_{\min}$ raw & $\lambda_{\min}$ used & min $|q_{ij}|$ & median $|q_{ij}|$ & max $|q_{ij}|$ \\",
+             r"network & $Q$ method & edges & $\lambda_{\min}$ raw & $\lambda_{\min}$ used & mean $|q_{ij}|$ & min $|q_{ij}|$ & max $|q_{ij}|$ \\",
              r"\midrule"]
-    for (net, qm), r in t.iterrows():
-        lines.append(f"{NET[net]} & {QM[qm]} & {r.e:.1f} & {r.lb:.3f} & {r.la:.3f} & {r.q1:.3f} & {r.q2:.3f} & {r.q3:.3f} \\\\")
+    for net, qm in SETTINGS:
+        A, Q, rec = g.matched_precision(net, qm, a.Q_SEED, a.P)
+        q = np.abs(Q[iu][A[iu]])
+        lines.append(f"{NET[net]} & {QM[qm]} & {int(A[iu].sum())} & {rec['lmin_before']:.3f} & {rec['lmin_after']:.3f} & "
+                     f"{q.mean():.3f} & {q.min():.3f} & {q.max():.3f} \\\\")
+        key = {"er": "ER", "hub": "Hub"}[net] + {"dominance": "Dom", "partial_orth": "PO"}[qm]
+        num(f"qMean{key}", q.mean())
+        num(f"lminRaw{key}", rec["lmin_before"], "{:.3f}")
+        num(f"lminUsed{key}", rec["lmin_after"], "{:.3f}")
+        num(f"edges{key}", int(A[iu].sum()), "{:d}")
+        num(f"weak{key}", int((q < 0.1).sum()), "{:d}")
     lines += [r"\bottomrule", r"\end{tabular}"]
     write("tab_truth.tex", "\n".join(lines) + "\n")
-    num("lminERraw", t.loc[("er", "partial_orth"), "lb"], "{:.3f}")
-    num("lminER", t.loc[("er", "dominance"), "la"], "{:.3f}")
-    num("lminHubraw", t.loc[("hub", "partial_orth"), "lb"], "{:.3f}")
-    num("lminHub", t.loc[("hub", "dominance"), "la"], "{:.3f}")
 
 
 def tab_f1(s):
@@ -190,12 +199,21 @@ def part_a_numbers(s, paired, errors, flags, timing, grid):
     num("simMinutes", timing.total.sum() / 60 / 6, "{:.0f}")
 
 
+def strength_numbers(st):
+    """Share of true edges found at the path point with the true edge count, by |q_ij|."""
+    t = st.groupby(["N", "bin"])[["found", "n_edges"]].sum()
+    tpr = t.found / t.n_edges
+    for N, nk in ((20, "Twenty"), (100, "Hundred"), (400, "Four")):
+        for b, bk in (("below 0.1", "Weak"), ("0.1 to 0.2", "Mid"), ("0.2 and above", "Strong")):
+            num(f"str{bk}{nk}", 100 * tpr.loc[(N, b)], "{:.0f}")
+
+
 # ------------------------------------------------------------------ Part B
 def sector_order(names):
     return [t for ts in SECTORS.values() for t in ts if t in names]
 
 
-def fig_nifty(edges, names):
+def fig_nifty(edges, names, lam_grid, choice):
     order = sector_order(names)
     pos = {t: k for k, t in enumerate(order)}
     p = len(order)
@@ -224,17 +242,21 @@ def fig_nifty(edges, names):
     cb = fig.colorbar(im, ax=ax1, fraction=0.04, pad=0.02)
     cb.ax.tick_params(labelsize=5.5)
     cb.outline.set_linewidth(0.3)
-    st = edges[edges.freq_glasso >= 0.8]
-    x = st.pcor_refit.abs()
-    ax2.plot([0, 0.75], [0, 0.75], color=MUTED, lw=0.6, zorder=1)
-    ax2.scatter(x, st.pcor_glasso_cv.abs(), s=9, color=BLUE, lw=0.4, edgecolor="#fcfcfb", label="graphical lasso", zorder=2)
-    keep = st.pcor_rw_cv != 0
-    ax2.scatter(x[keep], st.pcor_rw_cv[keep].abs(), s=9, color=ORANGE, lw=0.4, edgecolor="#fcfcfb", label="reweighted", zorder=3)
-    ax2.set_xlabel("|partial correlation|, unpenalised refit")
-    ax2.set_ylabel("|partial correlation|, penalised fit")
-    ax2.set_title("stable edges: shrinkage at the CV penalty", fontsize=7)
-    ax2.set_xlim(0, 0.72)
-    ax2.set_ylim(0, 0.72)
+    per = lam_grid.groupby(["estimator", "network", "q_method", "lam"]).f1.mean().reset_index()
+    pooled = lam_grid.groupby(["estimator", "lam"]).f1.mean().reset_index()
+    ch = choice[choice.scope == "pooled"].set_index("estimator")
+    for est, col, lab in (("glasso", BLUE, "graphical lasso"), ("ns", ORANGE, "neighbourhood sel.")):
+        for (_, _), sub in per[per.estimator == est].groupby(["network", "q_method"]):
+            ax2.plot(sub.lam, sub.f1, color=col, lw=0.5, alpha=0.35)
+        sub = pooled[pooled.estimator == est]
+        ax2.plot(sub.lam, sub.f1, color=col, lw=1.4, label=lab)
+    ax2.axvline(ch.loc["glasso", "lam"], color=MUTED, lw=0.6, ls=":")
+    ax2.set_xscale("log")
+    ax2.set_xlabel(r"penalty $\lambda$ (data standardised)")
+    ax2.set_ylabel("mean F1")
+    ax2.set_title(f"choosing $\\lambda$: simulation at p = {macros["pStocks"]}, N = {macros["nDays"]}\n"
+                  "thick: mean of four settings, thin: each setting", fontsize=7)
+    ax2.set_ylim(0, 1)
     ax2.grid(color=GRID, lw=0.4)
     ax2.spines[["top", "right"]].set_visible(False)
     ax2.legend(loc="upper left")
@@ -246,64 +268,53 @@ def fig_nifty(edges, names):
 
 def tab_edges(edges):
     st = edges[edges.freq_glasso >= 0.8]
-    top = st.reindex(st.pcor_refit.abs().sort_values(ascending=False).index).head(3)
-    rows = pd.concat([top, edges.set_index(["i", "j"]).loc[[COMMENTED_NEGATIVE]].reset_index()])
-    lines = [r"\begin{tabular}{llrrrrrrr}", r"\toprule",
-             r"pair & sectors & corr. & \multicolumn{3}{c}{selection freq.} & \multicolumn{3}{c}{partial corr.} \\",
-             r"\cmidrule(lr){4-6}\cmidrule(lr){7-9}",
-             r" & & & lasso & NS & mkt.\ out & refit & lasso & rew. \\", r"\midrule"]
+    rows = st.reindex(st.pcor_refit.abs().sort_values(ascending=False).index).head(4)
+    lines = [r"\begin{tabular}{llrrrrrr}", r"\toprule",
+             r"pair & sectors & corr. & \multicolumn{3}{c}{selection freq.} & \multicolumn{2}{c}{partial corr.} \\",
+             r"\cmidrule(lr){4-6}\cmidrule(lr){7-8}",
+             r" & & & lasso & NS & mkt.\ out & refit & lasso \\", r"\midrule"]
     for r in rows.itertuples():
         sec = r.sector_i if r.sector_i == r.sector_j else f"{r.sector_i}/{r.sector_j}"
         pair = f"{r.i}, {r.j}".replace("&", r"\&")
         lines.append(f"{pair} & {sec} & ${r.corr:.2f}$ & {r.freq_glasso:.2f} & {r.freq_ns:.2f} & {r.freq_glasso_market:.2f} & "
-                     f"${r.pcor_refit:+.2f}$ & ${r.pcor_glasso_cv:+.2f}$ & ${r.pcor_rw_cv:+.2f}$ \\\\")
+                     f"${r.pcor_refit:+.2f}$ & ${r.pcor_glasso:+.2f}$ \\\\")
     lines += [r"\bottomrule", r"\end{tabular}"]
     write("tab_edges.tex", "\n".join(lines) + "\n")
 
 
-def part_b_numbers(edges, summ, matched, mtruth):
+def part_b_numbers(edges, summ, matched, mtruth, choice):
     sm = summ.iloc[0]
     num("nDays", int(sm.N), "{:d}")
     num("pStocks", int(sm.p), "{:d}")
     num("nHalf", int(sm.N) // 2, "{:d}")
-    for col, name in (("glasso_bic", "BGlBic"), ("glasso_cv", "BGlCv"), ("ns_bic", "BNsBic"), ("ns_cv", "BNsCv"),
-                      ("rw_bic", "BRwBic"), ("rw_cv", "BRwCv")):
-        num(name, int(edges[col].astype(str).eq("True").sum()), "{:d}")
-    g, n, rw = edges.freq_glasso >= 0.8, edges.freq_ns >= 0.8, edges.freq_rw >= 0.8
-    gm, nm = edges.freq_glasso_market >= 0.8, edges.freq_ns_market >= 0.8
+    ch = choice[choice.scope == "pooled"].set_index("estimator")
+    per = choice[choice.scope == "setting"]
+    num("lamGl", ch.loc["glasso", "lam"], "{:.3f}")
+    num("lamNs", ch.loc["ns", "lam"], "{:.3f}")
+    num("lamIdx", int(ch.loc["glasso", "k"]) + 1, "{:d}")
+    num("lamGridSize", int(ch.loc["glasso", "grid_size"]), "{:d}")
+    num("lamSpreadMin", per.lam.min(), "{:.3f}")
+    num("lamSpreadMax", per.lam.max(), "{:.3f}")
+    num("lamFOneGl", ch.loc["glasso", "f1"])
+    num("lamFOneNs", ch.loc["ns", "f1"])
+    num("BFullGl", int(edges.glasso_full.astype(str).eq("True").sum()), "{:d}")
+    num("BFullNs", int(edges.ns_full.astype(str).eq("True").sum()), "{:d}")
+    g, n = edges.freq_glasso >= 0.8, edges.freq_ns >= 0.8
+    gm = edges.freq_glasso_market >= 0.8
     num("stGl", int(g.sum()), "{:d}")
     num("stNs", int(n.sum()), "{:d}")
     num("stBoth", int((g & n).sum()), "{:d}")
     num("stJac", (g & n).sum() / (g | n).sum())
-    num("stRw", int(rw.sum()), "{:d}")
-    num("stRwInGl", int((rw & g).sum()), "{:d}")
     num("stAlways", int((edges.freq_glasso == 1).sum()), "{:d}")
     num("pairs", len(edges), "{:,d}")
     num("withinGl", 100 * edges.same_sector[g].mean(), "{:.0f}")
     num("withinNs", 100 * edges.same_sector[n].mean(), "{:.0f}")
-    num("withinRw", 100 * edges.same_sector[rw].mean(), "{:.0f}")
     num("withinBase", 100 * edges.same_sector.mean(), "{:.0f}")
     num("withinRatio", edges.same_sector[g].mean() / edges.same_sector.mean(), "{:.0f}")
-    ng = edges.set_index(["i", "j"]).loc[COMMENTED_NEGATIVE]
-    num("negCorr", ng["corr"], "{:.2f}")
-    num("negFreq", 100 * ng.freq_glasso, "{:.0f}")
-    num("negPcor", ng.pcor_refit, "{:.2f}")
     num("withinMkt", 100 * edges.same_sector[gm].mean(), "{:.0f}")
     num("stMkt", int(gm.sum()), "{:d}")
-    num("stMktNs", int(nm.sum()), "{:d}")
     num("stKeptMkt", int((g & gm).sum()), "{:d}")
     num("negStable", int((g & (edges.pcor_refit < 0)).sum()), "{:d}")
-    k = g & (edges.pcor_glasso_cv != 0)
-    ratio = edges.pcor_glasso_cv[k].abs() / edges.pcor_refit[k].abs()
-    kr = g & (edges.pcor_rw_cv != 0)
-    ratio_rw = edges.pcor_rw_cv[kr].abs() / edges.pcor_refit[kr].abs()
-    num("shrinkGl", ratio.median())
-    num("shrinkRw", ratio_rw.median())
-    kb = edges.glasso_bic.astype(str).eq("True")
-    num("shrinkGlBic", (edges.pcor_glasso_bic[kb].abs() / edges.pcor_refit_glasso_bic[kb].abs()).median())
-    num("rwLamIdx", int(sm.rw_j_cv) + 1, "{:d}")
-    num("rwGridSize", int(sm.rw_grid_size), "{:d}")
-    num("rwMMiters", int(sm.rw_cv_mm_iters), "{:d}")
     R = pd.read_csv(os.path.join(HERE, "data", "nifty50_returns.csv"), index_col=0)
     ev = np.linalg.eigvalsh(np.corrcoef(R.values.T))
     num("topEig", 100 * ev[-1] / ev.sum(), "{:.0f}")
@@ -315,15 +326,53 @@ def part_b_numbers(edges, summ, matched, mtruth):
     num("mQmed", mt.q_median, "{:.3f}")
     num("mQmax", mt.q_max, "{:.2f}")
     m = matched.groupby("estimator").mean(numeric_only=True)
-    num("mPrecGl", 100 * m.loc["glasso", "precision"], "{:.0f}")
-    num("mPrecNs", 100 * m.loc["ns", "precision"], "{:.0f}")
-    num("mRecGl", 100 * m.loc["glasso", "recall"], "{:.0f}")
-    num("mRecNs", 100 * m.loc["ns", "recall"], "{:.0f}")
+    for est, key in (("glasso", "Gl"), ("ns", "Ns")):
+        num(f"mTpr{key}", m.loc[est, "tpr"])
+        num(f"mFpr{key}", m.loc[est, "fpr"], "{:.3f}")
+        num(f"mEdges{key}", m.loc[est, "edges"], "{:.0f}")
+        num(f"mStTpr{key}", m.loc[est, "stable_tpr"])
+        num(f"mStFpr{key}", m.loc[est, "stable_fpr"], "{:.3f}")
+        num(f"mStPrec{key}", 100 * m.loc[est, "stable_precision"], "{:.0f}")
     num("mStrong", int(m.loc["glasso", "strong_edges"]), "{:d}")
     num("mRecStrongMin", 100 * matched.recall_strong.min(), "{:.0f}")
     num("mPrecAlways", 100 * matched[matched.estimator == "glasso"].precision_always.mean(), "{:.0f}")
     num("mPrecAlwaysMin", 100 * matched.precision_always.min(), "{:.0f}")
     num("mReps", int(matched.rep.nunique()), "{:d}")
+    flags = int(sm.sub_glasso_admm_nonconv + sm.sub_ns_warnings + sm.sub_market_glasso_admm_nonconv + sm.sub_market_ns_warnings
+                + (not bool(sm.glasso_admm_ok)) + sm.ns_warnings)
+    num("bSolverFlags", flags, "{:d}")
+
+
+# ------------------------------------------------------------------ Part C2, one setting
+def tab_c2(c2):
+    m = c2.groupby(["target_frac", "estimator"]).mean(numeric_only=True)
+    lines = [r"\begin{tabular}{rrcccccccc}", r"\toprule",
+             r" & & \multicolumn{4}{c}{graphical lasso} & \multicolumn{4}{c}{reweighted} \\",
+             r"\cmidrule(lr){3-6}\cmidrule(lr){7-10}",
+             r"target & & edges & TP & F1 & bias & edges & TP & F1 & bias \\", r"\midrule"]
+    for t in sorted(c2.target_frac.unique()):
+        gl, rw = m.loc[(t, "glasso")], m.loc[(t, "reweighted")]
+        lab = {0.5: r"$\frac12|E|$", 1.0: r"$|E|$", 1.5: r"$\frac32|E|$"}[t]
+        lines.append(f"{lab} & {int(gl.target)} & {gl.edges:.1f} & {gl.tp:.1f} & {gl.f1:.2f} & ${gl.bias:+.3f}$ & "
+                     f"{rw.edges:.1f} & {rw.tp:.1f} & {rw.f1:.2f} & ${rw.bias:+.3f}$ \\\\")
+    lines += [r"\bottomrule", r"\end{tabular}"]
+    write("tab_c2.tex", "\n".join(lines) + "\n")
+    one = m.xs(1.0, level="target_frac")
+    num("cTrue", int(c2.true_edges.iloc[0]), "{:d}")
+    num("cBiasGl", one.loc["glasso", "bias"], "{:+.3f}")
+    num("cBiasRw", one.loc["reweighted", "bias"], "{:+.3f}")
+    num("cBiasDetGl", one.loc["glasso", "bias_detected"], "{:+.3f}")
+    num("cBiasDetRw", one.loc["reweighted", "bias_detected"], "{:+.3f}")
+    num("cFOneGl", one.loc["glasso", "f1"])
+    num("cFOneRw", one.loc["reweighted", "f1"])
+    tp_gap = (m.xs("glasso", level="estimator").tp - m.xs("reweighted", level="estimator").tp).abs().max()
+    num("cTpGapMax", tp_gap, "{:.1f}")
+    num("cGapMax", int(c2.gap.abs().max()), "{:d}")
+    rw = c2[c2.estimator == "reweighted"]
+    num("cFits", len(rw), "{:d}")
+    num("cFinc", int((pd.to_numeric(rw.n_inc_rel) > 0).sum()), "{:d}")
+    num("cMMcap", int((rw.mm_converged.astype(str) != "True").sum()), "{:d}")
+    num("cLamOverEps", float((rw.lam_over_lmax / 1e-3).median()))
 
 
 # ------------------------------------------------------------------ aside and checks
@@ -393,11 +442,13 @@ def main():
     s = rd("a_summary.csv")
     tab_f1(s)
     part_a_numbers(s, rd("a_paired.csv"), rd("a_errors.csv"), rd("a_flags.csv"), rd("a_timing.csv"), grid)
+    strength_numbers(rd("a_strength.csv"))
     edges = rd("b_edges.csv")
     names = sorted(set(edges.i) | set(edges.j))
-    fig_nifty(edges, names)
+    part_b_numbers(edges, rd("b_summary.csv"), rd("b_matched.csv"), rd("b_matched_truth.csv"), rd("b_lambda_choice.csv"))
+    fig_nifty(edges, names, rd("b_lambda.csv"), rd("b_lambda_choice.csv"))
     tab_edges(edges)
-    part_b_numbers(edges, rd("b_summary.csv"), rd("b_matched.csv"), rd("b_matched_truth.csv"))
+    tab_c2(rd("c2_matched.csv"))
     tab_lap(rd("lap_fits.csv"))
     check_numbers(rd("check_sklearn.csv"))
     probe_numbers()

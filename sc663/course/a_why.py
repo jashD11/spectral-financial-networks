@@ -5,8 +5,10 @@
 2. Where the errors are, refitting each dataset's paths: at the path point whose edge
    count is closest to the true count, the share of false positives that join two
    nodes with a common true neighbour ("two-hop" pairs), and TPR.
+3. Edge strength: at the same path point, the share of true edges found, by |q_ij| on
+   the unit-diagonal scale (bins STRENGTH_BINS).
 
-Writes a_paired.csv and a_errors.csv.
+Writes a_paired.csv, a_errors.csv and a_strength.csv.
 """
 import argparse
 import os
@@ -20,6 +22,8 @@ import generators as g
 from common import RESULTS, edges_of, pmap, write_csv
 
 SETTING = ["network", "q_method", "N"]
+STRENGTH_BINS = (0.0, 0.1, 0.2, np.inf)
+BIN_NAMES = ("below 0.1", "0.1 to 0.2", "0.2 and above")
 
 
 def paired():
@@ -50,7 +54,7 @@ def classify(A_hat, A0, iu):
 
 def job(key):
     net, method, N, seed = key
-    A0, Q0, _ = g.matched_precision(net, method, seed, a.P)
+    A0, Q0, _ = g.matched_precision(net, method, a.Q_SEED, a.P)
     X, S = g.sample(Q0, N, seed)
     iu = edges_of(a.P)
     k0 = int(A0[iu].sum())
@@ -59,13 +63,20 @@ def job(key):
     Z = es.standardize(X)
     B, _ = es.ns_path(Z, np.array(es.FRACS) * es.ns_alpha_max(Z))
     ns = [es.or_rule(b) for b in B]
-    rows = []
+    rows, strength = [], []
+    qabs = np.abs(Q0[iu])
+    bins = np.digitize(qabs, STRENGTH_BINS[1:-1])
     for name, adjs in (("glasso", gl), ("ns", ns)):
         i = int(np.argmin([abs(int(A[iu].sum()) - k0) for A in adjs]))
         r = dict(network=net, q_method=method, N=N, seed=seed, estimator=name, true_edges=k0)
         r.update(classify(adjs[i], A0, iu))
         rows.append(r)
-    return rows
+        found = adjs[i][iu]
+        for b, label in enumerate(BIN_NAMES):
+            on = A0[iu] & (bins == b)
+            strength.append(dict(network=net, q_method=method, N=N, seed=seed, estimator=name, bin=label,
+                                 n_edges=int(on.sum()), found=int((found & on).sum())))
+    return rows, strength
 
 
 def main():
@@ -74,8 +85,10 @@ def main():
     args = ap.parse_args()
     p = paired()
     write_csv("a_paired.csv", p.to_dict("records"))
-    rows = [r for out in pmap(job, a.all_keys(), args.workers) for r in out]
+    outs = pmap(job, a.all_keys(), args.workers)
+    rows = [r for out in outs for r in out[0]]
     write_csv("a_errors.csv", rows)
+    write_csv("a_strength.csv", [r for out in outs for r in out[1]])
     e = pd.DataFrame(rows).groupby(SETTING + ["estimator"])[["edges", "tpr", "fp", "fp_two_hop_share", "two_hop_pairs_share"]].mean()
     pd.set_option("display.width", 200, "display.float_format", lambda x: f"{x:.3f}")
     print("PAIRED F1 DIFFERENCES, glasso minus NS\n", p.to_string(index=False), "\n")

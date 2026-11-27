@@ -1,244 +1,439 @@
-finished ('er', 'dominance', 20, 0) in 141.7s
-finished ('er', 'dominance', 20, 5) in 174.2s
-finished ('er', 'dominance', 20, 3) in 198.3s
-finished ('er', 'dominance', 20, 4) in 300.8s
-finished ('er', 'dominance', 20, 2) in 311.5s
-finished ('er', 'dominance', 20, 7) in 156.4s
-finished ('er', 'dominance', 20, 8) in 154.1s
-finished ('er', 'dominance', 20, 10) in 79.5s
-finished ('er', 'dominance', 20, 1) in 471.3s
-finished ('er', 'dominance', 20, 6) in 350.3s
-finished ('er', 'dominance', 20, 12) in 153.5s
-finished ('er', 'dominance', 20, 9) in 238.9s
-finished ('er', 'dominance', 20, 14) in 73.6s
-finished ('er', 'dominance', 20, 11) in 251.4s
-finished ('er', 'dominance', 20, 19) in 64.7s
-finished ('er', 'dominance', 20, 16) in 141.0s
+finished ('er', 'dominance', 20, 1) in 147.6s
+finished ('er', 'dominance', 20, 0) in 161.0s
+finished ('er', 'dominance', 20, 3) in 288.4s
+finished ('er', 'dominance', 20, 7) in 154.7s
+finished ('er', 'dominance', 20, 4) in 350.1s
+finished ('er', 'dominance', 20, 2) in 379.9s
+finished ('er', 'dominance', 20, 9) in 138.5s
+finished ('er', 'dominance', 20, 5) in 465.9s
+finished ('er', 'dominance', 20, 8) in 243.8s
+finished ('er', 'dominance', 20, 12) in 136.2s
+finished ('er', 'dominance', 20, 11) in 234.4s
+finished ('er', 'dominance', 20, 14) in 170.4s
+finished ('er', 'dominance', 20, 15) in 229.5s
+finished ('er', 'dominance', 20, 16) in 232.7s
+finished ('er', 'dominance', 20, 17) in 192.0s
 finished ('er', 'dominance', 100, 0) in 14.4s
-finished ('er', 'dominance', 100, 1) in 15.0s
-finished ('er', 'dominance', 20, 13) in 281.4s
-finished ('er', 'dominance', 100, 2) in 13.7s
-finished ('er', 'dominance', 100, 3) in 14.9s
-finished ('er', 'dominance', 100, 4) in 16.0s
-finished ('er', 'dominance', 100, 5) in 15.2s
-finished ('er', 'dominance', 20, 18) in 145.8s
-finished ('er', 'dominance', 100, 6) in 16.0s
-finished ('er', 'dominance', 100, 8) in 13.7s
-finished ('er', 'dominance', 100, 7) in 15.5s
-finished ('er', 'dominance', 100, 9) in 14.8s
-finished ('er', 'dominance', 100, 10) in 14.9s
-finished ('er', 'dominance', 100, 12) in 14.2s
-finished ('er', 'dominance', 100, 13) in 15.1s
-finished ('er', 'dominance', 100, 11) in 17.6s
-finished ('er', 'dominance', 100, 14) in 15.5s
-finished ('er', 'dominance', 100, 15) in 15.6s
-finished ('er', 'dominance', 100, 16) in 14.6s
-finished ('er', 'dominance', 100, 17) in 14.0s
-finished ('er', 'dominance', 100, 18) in 15.9s
-finished ('er', 'dominance', 400, 1) in 9.1s
+finished ('er', 'dominance', 20, 13) in 449.8s
+finished ('er', 'dominance', 100, 1) in 16.9s
+finished ('er', 'dominance', 100, 2) in 13.1s
+finished ('er', 'dominance', 100, 3) in 13.7s
+finished ('er', 'dominance', 100, 4) in 14.9s
+finished ('er', 'dominance', 100, 5) in 14.5s
+finished ('er', 'dominance', 100, 6) in 16.8s
+finished ('er', 'dominance', 100, 7) in 13.1s
+finished ('er', 'dominance', 100, 8) in 13.3s
+finished ('er', 'dominance', 100, 9) in 15.6s
+finished ('er', 'dominance', 100, 10) in 17.0s
+finished ('er', 'dominance', 20, 10) in 647.0s
+finished ('er', 'dominance', 100, 11) in 15.0s
+finished ('er', 'dominance', 100, 12) in 14.9s
+finished ('er', 'dominance', 100, 14) in 14.1s
+finished ('er', 'dominance', 100, 13) in 16.0s
+finished ('er', 'dominance', 100, 15) in 16.8s
+finished ('er', 'dominance', 100, 17) in 13.6s
+finished ('er', 'dominance', 100, 16) in 15.4s
+finished ('er', 'dominance', 100, 18) in 12.9s
 finished ('er', 'dominance', 400, 0) in 11.5s
-finished ('er', 'dominance', 100, 19) in 14.5s
-finished ('er', 'dominance', 400, 2) in 12.0s
-finished ('er', 'dominance', 20, 15) in 264.3s
-finished ('er', 'dominance', 400, 3) in 12.1s
-finished ('er', 'dominance', 400, 4) in 10.3s
-finished ('er', 'dominance', 400, 6) in 9.5s
-finished ('er', 'dominance', 400, 5) in 14.5s
-finished ('er', 'dominance', 400, 8) in 10.0s
-finished ('er', 'dominance', 400, 9) in 11.9s
-finished ('er', 'dominance', 400, 7) in 12.4s
-finished ('er', 'dominance', 400, 10) in 11.1s
-finished ('er', 'dominance', 400, 11) in 12.7s
-finished ('er', 'dominance', 400, 12) in 11.4s
-finished ('er', 'dominance', 400, 13) in 9.3s
-finished ('er', 'dominance', 400, 14) in 10.6s
-finished ('er', 'dominance', 400, 15) in 11.1s
-finished ('er', 'dominance', 400, 16) in 11.0s
-finished ('er', 'dominance', 400, 18) in 10.0s
-finished ('er', 'dominance', 400, 17) in 11.8s
-finished ('er', 'dominance', 400, 19) in 11.3s
-finished ('er', 'dominance', 20, 17) in 361.9s
-finished ('er', 'partial_orth', 20, 3) in 287.3s
-finished ('er', 'partial_orth', 20, 0) in 306.8s
-finished ('er', 'partial_orth', 20, 4) in 366.9s
-finished ('er', 'partial_orth', 20, 5) in 274.5s
-finished ('er', 'partial_orth', 20, 2) in 455.6s
-finished ('er', 'partial_orth', 20, 6) in 192.7s
-finished ('er', 'partial_orth', 20, 11) in 115.4s
-finished ('er', 'partial_orth', 20, 7) in 314.7s
-finished ('er', 'partial_orth', 20, 10) in 268.7s
-finished ('er', 'partial_orth', 20, 1) in 739.5s
-finished ('er', 'partial_orth', 20, 15) in 35.4s
-finished ('er', 'partial_orth', 20, 9) in 421.2s
-finished ('er', 'partial_orth', 20, 14) in 105.9s
-finished ('er', 'partial_orth', 20, 8) in 527.9s
-finished ('er', 'partial_orth', 20, 16) in 138.0s
+finished ('er', 'dominance', 100, 19) in 14.8s
+finished ('er', 'dominance', 400, 1) in 11.9s
+finished ('er', 'dominance', 400, 2) in 10.7s
+finished ('er', 'dominance', 400, 3) in 10.2s
+finished ('er', 'dominance', 400, 4) in 11.9s
+finished ('er', 'dominance', 400, 5) in 10.6s
+finished ('er', 'dominance', 400, 6) in 11.3s
+finished ('er', 'dominance', 400, 7) in 10.3s
+finished ('er', 'dominance', 400, 8) in 10.5s
+finished ('er', 'dominance', 400, 9) in 10.7s
+finished ('er', 'dominance', 400, 11) in 9.9s
+finished ('er', 'dominance', 400, 10) in 10.8s
+finished ('er', 'dominance', 400, 12) in 10.2s
+finished ('er', 'dominance', 400, 14) in 10.7s
+finished ('er', 'dominance', 400, 13) in 11.4s
+finished ('er', 'dominance', 400, 15) in 10.3s
+finished ('er', 'dominance', 400, 16) in 10.3s
+finished ('er', 'dominance', 400, 17) in 11.0s
+finished ('er', 'dominance', 400, 18) in 10.6s
+finished ('er', 'dominance', 400, 19) in 10.8s
+finished ('er', 'dominance', 20, 6) in 1015.4s
+finished ('er', 'dominance', 20, 19) in 323.3s
+finished ('er', 'partial_orth', 20, 0) in 302.7s
+finished ('er', 'partial_orth', 20, 2) in 306.8s
+finished ('er', 'partial_orth', 20, 5) in 64.0s
+finished ('er', 'partial_orth', 20, 4) in 338.9s
+finished ('er', 'partial_orth', 20, 3) in 436.0s
+finished ('er', 'dominance', 20, 18) in 841.1s
+finished ('er', 'partial_orth', 20, 6) in 291.3s
+finished ('er', 'partial_orth', 20, 10) in 188.8s
+finished ('er', 'partial_orth', 20, 1) in 763.4s
+finished ('er', 'partial_orth', 20, 13) in 60.3s
+finished ('er', 'partial_orth', 20, 7) in 479.3s
+finished ('er', 'partial_orth', 20, 12) in 114.4s
+finished ('er', 'partial_orth', 20, 11) in 333.9s
+finished ('er', 'partial_orth', 20, 14) in 273.1s
+finished ('er', 'partial_orth', 20, 9) in 613.3s
+finished ('er', 'partial_orth', 20, 17) in 180.6s
 finished ('er', 'partial_orth', 100, 0) in 13.2s
-finished ('er', 'partial_orth', 100, 1) in 13.6s
-finished ('er', 'partial_orth', 100, 2) in 14.8s
-finished ('er', 'partial_orth', 100, 3) in 14.2s
-finished ('er', 'partial_orth', 100, 4) in 14.0s
-finished ('er', 'partial_orth', 100, 5) in 14.3s
-finished ('er', 'partial_orth', 100, 6) in 13.0s
-finished ('er', 'partial_orth', 100, 7) in 13.8s
-finished ('er', 'partial_orth', 100, 8) in 12.8s
-finished ('er', 'partial_orth', 100, 9) in 15.4s
-finished ('er', 'partial_orth', 100, 10) in 12.7s
-finished ('er', 'partial_orth', 100, 11) in 14.0s
-finished ('er', 'partial_orth', 100, 12) in 13.9s
-finished ('er', 'partial_orth', 20, 18) in 263.0s
-finished ('er', 'partial_orth', 20, 12) in 502.7s
-finished ('er', 'partial_orth', 100, 13) in 13.6s
-finished ('er', 'partial_orth', 100, 14) in 13.4s
-finished ('er', 'partial_orth', 100, 15) in 12.0s
-finished ('er', 'partial_orth', 100, 17) in 11.8s
-finished ('er', 'partial_orth', 100, 16) in 15.5s
-finished ('er', 'partial_orth', 100, 18) in 15.1s
-finished ('er', 'partial_orth', 400, 0) in 9.5s
-finished ('er', 'partial_orth', 100, 19) in 15.2s
-finished ('er', 'partial_orth', 400, 1) in 9.3s
-finished ('er', 'partial_orth', 400, 2) in 11.8s
-finished ('er', 'partial_orth', 400, 3) in 9.8s
-finished ('er', 'partial_orth', 400, 4) in 10.8s
-finished ('er', 'partial_orth', 400, 6) in 8.5s
-finished ('er', 'partial_orth', 400, 5) in 10.9s
-finished ('er', 'partial_orth', 400, 7) in 12.4s
-finished ('er', 'partial_orth', 400, 8) in 9.7s
-finished ('er', 'partial_orth', 400, 9) in 11.6s
-finished ('er', 'partial_orth', 400, 10) in 8.7s
-finished ('er', 'partial_orth', 400, 11) in 9.9s
-finished ('er', 'partial_orth', 400, 12) in 11.8s
-finished ('er', 'partial_orth', 400, 13) in 8.8s
-finished ('er', 'partial_orth', 400, 14) in 9.4s
-finished ('er', 'partial_orth', 400, 15) in 9.5s
-finished ('er', 'partial_orth', 400, 16) in 11.1s
-finished ('er', 'partial_orth', 400, 17) in 8.1s
-finished ('er', 'partial_orth', 400, 18) in 9.7s
-finished ('er', 'partial_orth', 400, 19) in 11.8s
-finished ('hub', 'dominance', 20, 2) in 33.3s
-finished ('er', 'partial_orth', 20, 19) in 339.5s
-finished ('hub', 'dominance', 20, 0) in 119.9s
-finished ('hub', 'dominance', 20, 4) in 81.2s
-finished ('hub', 'dominance', 20, 3) in 138.5s
-finished ('hub', 'dominance', 20, 6) in 54.6s
-finished ('er', 'partial_orth', 20, 17) in 636.9s
-finished ('hub', 'dominance', 20, 1) in 276.5s
-finished ('hub', 'dominance', 20, 5) in 165.8s
-finished ('hub', 'dominance', 20, 7) in 110.1s
-finished ('er', 'partial_orth', 20, 13) in 910.4s
-finished ('hub', 'dominance', 20, 10) in 107.6s
-finished ('hub', 'dominance', 20, 12) in 97.6s
-finished ('hub', 'dominance', 20, 11) in 174.8s
-finished ('hub', 'dominance', 20, 14) in 91.7s
-finished ('hub', 'dominance', 20, 13) in 154.0s
-finished ('hub', 'dominance', 20, 17) in 67.3s
-finished ('hub', 'dominance', 20, 18) in 60.0s
-finished ('hub', 'dominance', 100, 0) in 14.1s
-finished ('hub', 'dominance', 100, 1) in 17.7s
-finished ('hub', 'dominance', 20, 19) in 35.5s
-finished ('hub', 'dominance', 20, 8) in 409.0s
-finished ('hub', 'dominance', 100, 2) in 12.4s
-finished ('hub', 'dominance', 100, 3) in 15.7s
-finished ('hub', 'dominance', 100, 5) in 15.9s
-finished ('hub', 'dominance', 100, 4) in 19.4s
-finished ('hub', 'dominance', 100, 6) in 16.0s
-finished ('hub', 'dominance', 100, 7) in 16.6s
-finished ('hub', 'dominance', 100, 8) in 16.8s
-finished ('hub', 'dominance', 20, 16) in 169.2s
-finished ('hub', 'dominance', 100, 9) in 13.6s
-finished ('hub', 'dominance', 100, 13) in 15.4s
-finished ('hub', 'dominance', 20, 15) in 255.3s
-finished ('hub', 'dominance', 100, 10) in 17.5s
-finished ('hub', 'dominance', 100, 11) in 17.3s
-finished ('hub', 'dominance', 100, 12) in 17.4s
-finished ('hub', 'dominance', 20, 9) in 395.9s
-finished ('hub', 'dominance', 100, 15) in 14.6s
-finished ('hub', 'dominance', 100, 14) in 16.2s
-finished ('hub', 'dominance', 100, 16) in 15.9s
-finished ('hub', 'dominance', 100, 18) in 15.2s
-finished ('hub', 'dominance', 100, 17) in 18.2s
-finished ('hub', 'dominance', 100, 19) in 16.0s
-finished ('hub', 'dominance', 400, 0) in 11.6s
-finished ('hub', 'dominance', 400, 3) in 10.6s
-finished ('hub', 'dominance', 400, 1) in 13.4s
-finished ('hub', 'dominance', 400, 2) in 13.2s
-finished ('hub', 'dominance', 400, 4) in 15.4s
-finished ('hub', 'dominance', 400, 5) in 11.2s
-finished ('hub', 'dominance', 400, 6) in 10.7s
-finished ('hub', 'dominance', 400, 9) in 10.2s
-finished ('hub', 'dominance', 400, 7) in 13.2s
-finished ('hub', 'dominance', 400, 8) in 16.9s
-finished ('hub', 'dominance', 400, 10) in 12.7s
-finished ('hub', 'dominance', 400, 11) in 14.7s
-finished ('hub', 'dominance', 400, 13) in 12.0s
-finished ('hub', 'dominance', 400, 14) in 11.1s
-finished ('hub', 'dominance', 400, 12) in 15.2s
-finished ('hub', 'dominance', 400, 15) in 9.3s
-finished ('hub', 'dominance', 400, 16) in 11.1s
-finished ('hub', 'dominance', 400, 17) in 12.4s
-finished ('hub', 'dominance', 400, 18) in 12.4s
-finished ('hub', 'dominance', 400, 19) in 15.3s
-finished ('hub', 'partial_orth', 20, 4) in 15.6s
-finished ('hub', 'partial_orth', 20, 2) in 40.3s
-finished ('hub', 'partial_orth', 20, 5) in 41.0s
-finished ('hub', 'partial_orth', 20, 3) in 59.5s
-finished ('hub', 'partial_orth', 20, 7) in 27.8s
-finished ('hub', 'partial_orth', 20, 8) in 27.0s
-finished ('hub', 'partial_orth', 20, 9) in 43.4s
-finished ('hub', 'partial_orth', 20, 0) in 117.0s
-finished ('hub', 'partial_orth', 20, 12) in 22.2s
-finished ('hub', 'partial_orth', 20, 11) in 64.1s
-finished ('hub', 'partial_orth', 20, 1) in 145.2s
-finished ('hub', 'partial_orth', 20, 16) in 24.1s
-finished ('hub', 'partial_orth', 20, 17) in 26.0s
-finished ('hub', 'partial_orth', 20, 14) in 82.1s
-finished ('hub', 'partial_orth', 20, 13) in 125.5s
-finished ('hub', 'partial_orth', 100, 0) in 11.4s
-finished ('hub', 'partial_orth', 20, 10) in 182.1s
-finished ('hub', 'partial_orth', 100, 1) in 10.5s
-finished ('hub', 'partial_orth', 100, 2) in 14.2s
-finished ('hub', 'partial_orth', 100, 3) in 13.0s
-finished ('hub', 'partial_orth', 100, 4) in 10.1s
-finished ('hub', 'partial_orth', 100, 5) in 11.9s
-finished ('hub', 'partial_orth', 100, 6) in 11.5s
-finished ('hub', 'partial_orth', 100, 7) in 12.8s
-finished ('hub', 'partial_orth', 20, 19) in 91.0s
-finished ('hub', 'partial_orth', 100, 8) in 17.6s
-finished ('hub', 'partial_orth', 100, 9) in 11.4s
-finished ('hub', 'partial_orth', 20, 18) in 116.3s
-finished ('hub', 'partial_orth', 100, 10) in 10.7s
-finished ('hub', 'partial_orth', 100, 11) in 11.3s
-finished ('hub', 'partial_orth', 100, 12) in 11.6s
-finished ('hub', 'partial_orth', 100, 13) in 13.2s
-finished ('hub', 'partial_orth', 100, 14) in 9.9s
-finished ('hub', 'partial_orth', 100, 15) in 14.2s
-finished ('hub', 'partial_orth', 100, 17) in 10.2s
-finished ('hub', 'partial_orth', 100, 16) in 13.1s
-finished ('hub', 'partial_orth', 100, 18) in 12.6s
-finished ('hub', 'partial_orth', 100, 19) in 10.3s
-finished ('hub', 'partial_orth', 400, 1) in 8.1s
-finished ('hub', 'partial_orth', 400, 0) in 8.4s
-finished ('hub', 'partial_orth', 400, 2) in 11.6s
-finished ('hub', 'partial_orth', 400, 4) in 7.9s
-finished ('hub', 'partial_orth', 400, 5) in 9.5s
-finished ('hub', 'partial_orth', 400, 3) in 11.0s
-finished ('hub', 'partial_orth', 400, 6) in 7.8s
-finished ('hub', 'partial_orth', 400, 7) in 10.1s
-finished ('hub', 'partial_orth', 400, 9) in 8.4s
-finished ('hub', 'partial_orth', 400, 10) in 8.5s
-finished ('hub', 'partial_orth', 400, 8) in 15.5s
-finished ('hub', 'partial_orth', 400, 11) in 10.4s
-finished ('hub', 'partial_orth', 400, 12) in 10.6s
-finished ('hub', 'partial_orth', 400, 13) in 9.7s
-finished ('hub', 'partial_orth', 400, 14) in 9.8s
-finished ('hub', 'partial_orth', 400, 15) in 7.1s
-finished ('hub', 'partial_orth', 400, 16) in 10.5s
-finished ('hub', 'partial_orth', 400, 17) in 8.2s
-finished ('hub', 'partial_orth', 400, 19) in 8.4s
-finished ('hub', 'partial_orth', 400, 18) in 9.0s
-finished ('hub', 'partial_orth', 20, 15) in 545.0s
-finished ('hub', 'partial_orth', 20, 6) in 787.5s
+finished ('er', 'partial_orth', 100, 1) in 13.1s
+finished ('er', 'partial_orth', 100, 2) in 12.0s
+finished ('er', 'partial_orth', 100, 3) in 11.8s
+finished ('er', 'partial_orth', 100, 4) in 12.5s
+finished ('er', 'partial_orth', 20, 19) in 78.5s
+finished ('er', 'partial_orth', 20, 18) in 91.3s
+finished ('er', 'partial_orth', 100, 5) in 13.2s
+finished ('er', 'partial_orth', 100, 6) in 12.2s
+finished ('er', 'partial_orth', 100, 7) in 11.2s
+finished ('er', 'partial_orth', 100, 8) in 11.6s
+finished ('er', 'partial_orth', 100, 9) in 14.0s
+finished ('er', 'partial_orth', 100, 10) in 14.5s
+finished ('er', 'partial_orth', 100, 11) in 13.4s
+finished ('er', 'partial_orth', 100, 12) in 12.0s
+finished ('er', 'partial_orth', 100, 13) in 12.9s
+finished ('er', 'partial_orth', 100, 14) in 13.7s
+finished ('er', 'partial_orth', 100, 15) in 14.1s
+finished ('er', 'partial_orth', 100, 16) in 14.3s
+finished ('er', 'partial_orth', 100, 17) in 12.6s
+finished ('er', 'partial_orth', 100, 18) in 12.7s
+finished ('er', 'partial_orth', 100, 19) in 14.8s
+finished ('er', 'partial_orth', 400, 0) in 10.4s
+finished ('er', 'partial_orth', 400, 1) in 9.5s
+finished ('er', 'partial_orth', 400, 2) in 10.2s
+finished ('er', 'partial_orth', 400, 3) in 10.0s
+finished ('er', 'partial_orth', 400, 4) in 9.2s
+finished ('er', 'partial_orth', 400, 5) in 9.3s
+finished ('er', 'partial_orth', 400, 6) in 8.3s
+finished ('er', 'partial_orth', 400, 7) in 9.2s
+finished ('er', 'partial_orth', 400, 8) in 9.2s
+finished ('er', 'partial_orth', 400, 9) in 9.1s
+finished ('er', 'partial_orth', 400, 10) in 9.7s
+finished ('er', 'partial_orth', 400, 11) in 9.5s
+finished ('er', 'partial_orth', 400, 12) in 9.3s
+finished ('er', 'partial_orth', 400, 13) in 9.0s
+finished ('er', 'partial_orth', 400, 14) in 9.1s
+finished ('er', 'partial_orth', 400, 15) in 9.3s
+finished ('er', 'partial_orth', 400, 16) in 8.7s
+finished ('er', 'partial_orth', 400, 18) in 8.6s
+finished ('er', 'partial_orth', 400, 17) in 10.2s
+finished ('er', 'partial_orth', 400, 19) in 9.3s
+finished ('er', 'partial_orth', 20, 8) in 919.5s
+finished ('er', 'partial_orth', 20, 15) in 499.2s
+finished ('hub', 'dominance', 20, 1) in 119.1s
+finished ('hub', 'dominance', 20, 0) in 130.4s
+finished ('hub', 'dominance', 20, 2) in 154.6s
+finished ('hub', 'dominance', 20, 5) in 106.5s
+finished ('hub', 'dominance', 20, 7) in 73.0s
+finished ('hub', 'dominance', 20, 4) in 240.7s
+finished ('hub', 'dominance', 20, 8) in 51.2s
+finished ('hub', 'dominance', 20, 9) in 48.0s
+finished ('hub', 'dominance', 20, 10) in 64.0s
+finished ('hub', 'dominance', 20, 12) in 57.8s
+finished ('hub', 'dominance', 20, 11) in 64.2s
+finished ('hub', 'dominance', 20, 3) in 345.8s
+finished ('hub', 'dominance', 20, 15) in 65.6s
+finished ('hub', 'dominance', 20, 16) in 106.9s
+finished ('hub', 'dominance', 20, 13) in 147.3s
+finished ('hub', 'dominance', 20, 14) in 175.6s
+finished ('er', 'partial_orth', 20, 16) in 970.7s
+finished ('hub', 'dominance', 100, 0) in 15.6s
+finished ('hub', 'dominance', 20, 19) in 45.1s
+finished ('hub', 'dominance', 100, 1) in 18.1s
+finished ('hub', 'dominance', 100, 2) in 15.5s
+finished ('hub', 'dominance', 100, 3) in 16.5s
+finished ('hub', 'dominance', 100, 4) in 20.1s
+finished ('hub', 'dominance', 100, 5) in 16.7s
+finished ('hub', 'dominance', 100, 6) in 16.8s
+finished ('hub', 'dominance', 20, 18) in 108.5s
+finished ('hub', 'dominance', 100, 7) in 16.9s
+finished ('hub', 'dominance', 100, 8) in 14.9s
+finished ('hub', 'dominance', 100, 9) in 16.1s
+finished ('hub', 'dominance', 100, 10) in 14.5s
+finished ('hub', 'dominance', 100, 11) in 16.4s
+finished ('hub', 'dominance', 100, 12) in 15.0s
+finished ('hub', 'dominance', 100, 13) in 17.3s
+finished ('hub', 'dominance', 100, 14) in 14.5s
+finished ('hub', 'dominance', 100, 16) in 16.7s
+finished ('hub', 'dominance', 100, 15) in 17.9s
+finished ('hub', 'dominance', 100, 17) in 16.3s
+finished ('hub', 'dominance', 100, 18) in 15.1s
+finished ('hub', 'dominance', 400, 0) in 12.7s
+finished ('hub', 'dominance', 100, 19) in 14.7s
+finished ('hub', 'dominance', 400, 1) in 10.7s
+finished ('hub', 'dominance', 20, 6) in 498.1s
+finished ('hub', 'dominance', 400, 2) in 13.4s
+finished ('hub', 'dominance', 400, 3) in 13.3s
+finished ('hub', 'dominance', 400, 4) in 13.2s
+finished ('hub', 'dominance', 400, 5) in 13.9s
+finished ('hub', 'dominance', 400, 6) in 12.0s
+finished ('hub', 'dominance', 400, 7) in 11.9s
+finished ('hub', 'dominance', 400, 8) in 12.5s
+finished ('hub', 'dominance', 400, 9) in 11.6s
+finished ('hub', 'dominance', 400, 10) in 11.6s
+finished ('hub', 'dominance', 20, 17) in 240.4s
+finished ('hub', 'dominance', 400, 11) in 12.6s
+finished ('hub', 'dominance', 400, 12) in 11.4s
+finished ('hub', 'dominance', 400, 13) in 11.2s
+finished ('hub', 'dominance', 400, 14) in 11.4s
+finished ('hub', 'dominance', 400, 16) in 11.3s
+finished ('hub', 'dominance', 400, 15) in 12.9s
+finished ('hub', 'dominance', 400, 17) in 12.1s
+finished ('hub', 'dominance', 400, 18) in 13.8s
+finished ('hub', 'dominance', 400, 19) in 11.8s
+finished ('hub', 'partial_orth', 20, 2) in 62.5s
+finished ('hub', 'partial_orth', 20, 4) in 82.9s
+finished ('hub', 'partial_orth', 20, 5) in 98.0s
+finished ('hub', 'partial_orth', 20, 0) in 118.8s
+finished ('hub', 'partial_orth', 20, 7) in 49.1s
+finished ('hub', 'partial_orth', 20, 6) in 94.9s
+finished ('hub', 'partial_orth', 20, 9) in 71.1s
+finished ('hub', 'partial_orth', 20, 11) in 60.2s
+finished ('hub', 'partial_orth', 20, 1) in 286.3s
+finished ('hub', 'partial_orth', 20, 3) in 300.7s
+finished ('hub', 'partial_orth', 20, 10) in 209.0s
+finished ('hub', 'partial_orth', 20, 15) in 49.7s
+finished ('hub', 'partial_orth', 20, 14) in 74.8s
+finished ('hub', 'partial_orth', 20, 16) in 78.5s
+finished ('hub', 'partial_orth', 20, 19) in 45.3s
+finished ('hub', 'partial_orth', 20, 12) in 289.7s
+finished ('hub', 'partial_orth', 100, 0) in 12.5s
+finished ('hub', 'partial_orth', 100, 1) in 14.4s
+finished ('hub', 'partial_orth', 100, 2) in 12.8s
+finished ('hub', 'partial_orth', 100, 3) in 13.2s
+finished ('hub', 'partial_orth', 100, 4) in 12.9s
+finished ('hub', 'partial_orth', 100, 5) in 12.7s
+finished ('hub', 'partial_orth', 100, 6) in 12.4s
+finished ('hub', 'partial_orth', 100, 7) in 13.5s
+finished ('hub', 'partial_orth', 100, 8) in 13.2s
+finished ('hub', 'partial_orth', 100, 9) in 11.1s
+finished ('hub', 'partial_orth', 100, 10) in 14.0s
+finished ('hub', 'partial_orth', 100, 11) in 11.1s
+finished ('hub', 'partial_orth', 100, 12) in 12.3s
+finished ('hub', 'partial_orth', 100, 13) in 13.0s
+finished ('hub', 'partial_orth', 100, 14) in 11.8s
+finished ('hub', 'partial_orth', 100, 15) in 12.6s
+finished ('hub', 'partial_orth', 100, 16) in 12.4s
+finished ('hub', 'partial_orth', 100, 17) in 12.4s
+finished ('hub', 'partial_orth', 100, 18) in 11.9s
+finished ('hub', 'partial_orth', 100, 19) in 11.4s
+finished ('hub', 'partial_orth', 400, 0) in 8.5s
+finished ('hub', 'partial_orth', 400, 1) in 8.5s
+finished ('hub', 'partial_orth', 400, 2) in 8.8s
+finished ('hub', 'partial_orth', 20, 8) in 509.9s
+finished ('hub', 'partial_orth', 400, 3) in 9.7s
+finished ('hub', 'partial_orth', 400, 4) in 9.4s
+finished ('hub', 'partial_orth', 400, 5) in 8.6s
+finished ('hub', 'partial_orth', 400, 6) in 9.1s
+finished ('hub', 'partial_orth', 400, 7) in 8.9s
+finished ('hub', 'partial_orth', 400, 8) in 9.5s
+finished ('hub', 'partial_orth', 400, 9) in 8.8s
+finished ('hub', 'partial_orth', 20, 18) in 279.3s
+finished ('hub', 'partial_orth', 400, 10) in 9.4s
+finished ('hub', 'partial_orth', 400, 11) in 8.2s
+finished ('hub', 'partial_orth', 400, 12) in 7.5s
+finished ('hub', 'partial_orth', 400, 13) in 8.9s
+finished ('hub', 'partial_orth', 400, 15) in 7.9s
+finished ('hub', 'partial_orth', 400, 14) in 8.7s
+finished ('hub', 'partial_orth', 400, 16) in 8.5s
+finished ('hub', 'partial_orth', 400, 17) in 10.1s
+finished ('hub', 'partial_orth', 400, 19) in 8.8s
+finished ('hub', 'partial_orth', 400, 18) in 9.7s
+finished ('hub', 'partial_orth', 20, 13) in 543.4s
+finished ('hub', 'partial_orth', 20, 17) in 502.1s
 wrote /Users/jash/Financial_networks_project/sc663/course/results/a_grid.csv (15920 rows)
 wrote /Users/jash/Financial_networks_project/sc663/course/results/a_truth.csv (240 rows)
 wrote /Users/jash/Financial_networks_project/sc663/course/results/a_timing.csv (240 rows)
+TRUE NETWORKS (medians over datasets)
+ network     q_method  true_edges  lmin_before  lmin_after  q_min  q_median  q_max
+     er    dominance      74.000        0.245       0.245  0.006     0.204  0.552
+     er partial_orth      74.000        0.004       0.245  0.009     0.118  0.520
+    hub    dominance      36.000        0.171       0.171  0.026     0.228  0.515
+    hub partial_orth      36.000        0.143       0.171  0.003     0.144  0.421 
+
+SELECTED MODELS
+ network     q_method   N  estimator   eps tuning  runs   edges   tpr   fpr    f1  f1_se   bias  bias_detected  hit_low  hit_high
+     er    dominance  20     glasso 0.000    bic    20  98.350 0.320 0.106 0.286  0.012 -0.165         -0.149    0.000     0.000
+     er    dominance  20     glasso 0.000     cv    20  39.150 0.184 0.036 0.223  0.023 -0.188         -0.194    0.000     0.150
+     er    dominance  20         ns 0.000    bic    20 401.950 0.645 0.502 0.200  0.004    NaN            NaN    0.000     0.000
+     er    dominance  20         ns 0.000     cv    20  44.350 0.193 0.043 0.218  0.025    NaN            NaN    0.000     0.150
+     er    dominance  20 reweighted 0.001    bic    20 238.100 0.493 0.286 0.237  0.008  0.793          1.681    0.250     0.000
+     er    dominance  20 reweighted 0.001     cv    20   1.150 0.012 0.000 0.022  0.011 -0.201          0.213    0.000     0.450
+     er    dominance  20 reweighted 0.010    bic    20 263.900 0.496 0.322 0.220  0.006  1.193          2.487    0.550     0.000
+     er    dominance  20 reweighted 0.010     cv    20   0.600 0.007 0.000 0.013  0.006 -0.204          0.170    0.000     0.450
+     er    dominance 100     glasso 0.000    bic    20  56.500 0.519 0.026 0.589  0.006 -0.150         -0.173    0.000     0.000
+     er    dominance 100     glasso 0.000     cv    20 153.150 0.708 0.143 0.467  0.010 -0.104         -0.108    0.000     0.000
+     er    dominance 100         ns 0.000    bic    20  66.950 0.576 0.034 0.605  0.006    NaN            NaN    0.000     0.000
+     er    dominance 100         ns 0.000     cv    20 162.950 0.712 0.156 0.449  0.010    NaN            NaN    0.000     0.000
+     er    dominance 100 reweighted 0.001    bic    20  61.250 0.535 0.031 0.588  0.008 -0.036          0.036    0.000     0.000
+     er    dominance 100 reweighted 0.001     cv    20  39.100 0.436 0.010 0.567  0.013 -0.076          0.003    0.000     0.000
+     er    dominance 100 reweighted 0.010    bic    20  63.150 0.545 0.032 0.590  0.007 -0.038          0.031    0.000     0.000
+     er    dominance 100 reweighted 0.010     cv    20  39.800 0.439 0.010 0.567  0.010 -0.077          0.000    0.000     0.000
+     er    dominance 400     glasso 0.000    bic    20  63.400 0.721 0.014 0.777  0.006 -0.113         -0.126    0.000     0.000
+     er    dominance 400     glasso 0.000     cv    20 212.000 0.886 0.207 0.460  0.006 -0.056         -0.058    0.000     0.000
+     er    dominance 400         ns 0.000    bic    20  68.900 0.768 0.017 0.796  0.007    NaN            NaN    0.000     0.000
+     er    dominance 400         ns 0.000     cv    20 221.200 0.889 0.220 0.450  0.010    NaN            NaN    0.000     0.000
+     er    dominance 400 reweighted 0.001    bic    20  59.050 0.713 0.009 0.793  0.005 -0.023         -0.000    0.000     0.000
+     er    dominance 400 reweighted 0.001     cv    20  57.950 0.730 0.006 0.819  0.004 -0.028         -0.011    0.000     0.000
+     er    dominance 400 reweighted 0.010    bic    20  59.700 0.720 0.009 0.797  0.006 -0.024         -0.003    0.000     0.000
+     er    dominance 400 reweighted 0.010     cv    20  62.750 0.755 0.010 0.817  0.005 -0.026         -0.011    0.000     0.000
+     er partial_orth  20     glasso 0.000    bic    20 131.450 0.302 0.155 0.227  0.009 -0.110         -0.113    0.000     0.000
+     er partial_orth  20     glasso 0.000     cv    20  27.200 0.120 0.026 0.160  0.020 -0.146         -0.219    0.000     0.150
+     er partial_orth  20         ns 0.000    bic    20 403.250 0.622 0.506 0.193  0.004    NaN            NaN    0.000     0.000
+     er partial_orth  20         ns 0.000     cv    20  19.500 0.084 0.019 0.117  0.018    NaN            NaN    0.000     0.250
+     er partial_orth  20 reweighted 0.001    bic    20 237.700 0.429 0.292 0.205  0.007  0.729          1.677    0.250     0.000
+     er partial_orth  20 reweighted 0.001     cv    20   0.550 0.007 0.000 0.014  0.006 -0.154          0.214    0.000     0.250
+     er partial_orth  20 reweighted 0.010    bic    20 271.600 0.462 0.336 0.200  0.005  1.305          2.789    0.650     0.000
+     er partial_orth  20 reweighted 0.010     cv    20   0.600 0.008 0.000 0.016  0.006 -0.154          0.150    0.000     0.250
+     er partial_orth 100     glasso 0.000    bic    20  51.400 0.369 0.034 0.436  0.008 -0.116         -0.150    0.000     0.000
+     er partial_orth 100     glasso 0.000     cv    20  93.750 0.466 0.084 0.413  0.007 -0.100         -0.114    0.000     0.000
+     er partial_orth 100         ns 0.000    bic    20  54.650 0.386 0.037 0.444  0.008    NaN            NaN    0.000     0.000
+     er partial_orth 100         ns 0.000     cv    20 106.900 0.480 0.101 0.396  0.010    NaN            NaN    0.000     0.000
+     er partial_orth 100 reweighted 0.001    bic    20  40.850 0.339 0.022 0.436  0.008 -0.051          0.041    0.000     0.000
+     er partial_orth 100 reweighted 0.001     cv    20  15.900 0.197 0.002 0.322  0.016 -0.095         -0.006    0.000     0.000
+     er partial_orth 100 reweighted 0.010    bic    20  44.200 0.350 0.026 0.438  0.009 -0.051          0.037    0.000     0.000
+     er partial_orth 100 reweighted 0.010     cv    20  17.400 0.212 0.002 0.340  0.016 -0.092         -0.008    0.000     0.000
+     er partial_orth 400     glasso 0.000    bic    20  54.650 0.547 0.020 0.630  0.007 -0.092         -0.114    0.000     0.000
+     er partial_orth 400     glasso 0.000     cv    20 172.200 0.741 0.166 0.448  0.010 -0.057         -0.060    0.000     0.000
+     er partial_orth 400         ns 0.000    bic    20  59.150 0.581 0.023 0.646  0.006    NaN            NaN    0.000     0.000
+     er partial_orth 400         ns 0.000     cv    20 186.800 0.753 0.186 0.432  0.010    NaN            NaN    0.000     0.000
+     er partial_orth 400 reweighted 0.001    bic    20  46.850 0.522 0.012 0.639  0.006 -0.031          0.001    0.000     0.000
+     er partial_orth 400 reweighted 0.001     cv    20  42.450 0.514 0.006 0.652  0.006 -0.039         -0.014    0.000     0.000
+     er partial_orth 400 reweighted 0.010    bic    20  46.850 0.520 0.012 0.636  0.006 -0.034         -0.003    0.000     0.000
+     er partial_orth 400 reweighted 0.010     cv    20  46.600 0.538 0.010 0.660  0.005 -0.037         -0.013    0.000     0.000
+    hub    dominance  20     glasso 0.000    bic    20  96.550 0.533 0.104 0.321  0.020 -0.145         -0.147    0.000     0.000
+    hub    dominance  20     glasso 0.000     cv    20  38.750 0.401 0.033 0.387  0.016 -0.176         -0.192    0.000     0.000
+    hub    dominance  20         ns 0.000    bic    20 395.650 0.625 0.502 0.104  0.003    NaN            NaN    0.000     0.000
+    hub    dominance  20         ns 0.000     cv    20  32.650 0.237 0.032 0.244  0.020    NaN            NaN    0.000     0.050
+    hub    dominance  20 reweighted 0.001    bic    20 180.600 0.571 0.215 0.225  0.022  0.606          1.082    0.400     0.000
+    hub    dominance  20 reweighted 0.001     cv    20   1.700 0.043 0.000 0.076  0.023 -0.202          0.140    0.000     0.250
+    hub    dominance  20 reweighted 0.010    bic    20 209.100 0.576 0.253 0.190  0.017  0.857          1.531    0.650     0.000
+    hub    dominance  20 reweighted 0.010     cv    20   1.950 0.047 0.000 0.081  0.026 -0.201          0.070    0.000     0.150
+    hub    dominance 100     glasso 0.000    bic    20  34.250 0.662 0.014 0.683  0.013 -0.134         -0.154    0.000     0.000
+    hub    dominance 100     glasso 0.000     cv    20  79.700 0.779 0.069 0.495  0.017 -0.097         -0.102    0.000     0.000
+    hub    dominance 100         ns 0.000    bic    20  52.800 0.683 0.038 0.560  0.012    NaN            NaN    0.000     0.000
+    hub    dominance 100         ns 0.000     cv    20  94.950 0.719 0.093 0.402  0.013    NaN            NaN    0.000     0.000
+    hub    dominance 100 reweighted 0.001    bic    20  33.700 0.675 0.013 0.698  0.009 -0.020          0.017    0.000     0.000
+    hub    dominance 100 reweighted 0.001     cv    20  24.400 0.574 0.005 0.683  0.008 -0.058         -0.020    0.000     0.000
+    hub    dominance 100 reweighted 0.010    bic    20  35.050 0.683 0.014 0.697  0.013 -0.020          0.013    0.000     0.000
+    hub    dominance 100 reweighted 0.010     cv    20  21.900 0.536 0.003 0.666  0.008 -0.071         -0.031    0.000     0.000
+    hub    dominance 400     glasso 0.000    bic    20  35.250 0.810 0.008 0.819  0.009 -0.093         -0.101    0.000     0.000
+    hub    dominance 400     glasso 0.000     cv    20 102.100 0.893 0.094 0.476  0.016 -0.056         -0.057    0.000     0.000
+    hub    dominance 400         ns 0.000    bic    20  42.400 0.821 0.017 0.756  0.010    NaN            NaN    0.000     0.000
+    hub    dominance 400         ns 0.000     cv    20 114.300 0.878 0.111 0.429  0.014    NaN            NaN    0.000     0.000
+    hub    dominance 400 reweighted 0.001    bic    20  33.500 0.804 0.006 0.836  0.012 -0.013         -0.001    0.000     0.000
+    hub    dominance 400 reweighted 0.001     cv    20  29.200 0.769 0.002 0.850  0.007 -0.026         -0.013    0.000     0.000
+    hub    dominance 400 reweighted 0.010    bic    20  35.300 0.811 0.008 0.826  0.015 -0.015         -0.004    0.000     0.000
+    hub    dominance 400 reweighted 0.010     cv    20  31.400 0.793 0.004 0.848  0.010 -0.023         -0.012    0.000     0.000
+    hub partial_orth  20     glasso 0.000    bic    20  79.700 0.368 0.089 0.242  0.012 -0.126         -0.141    0.000     0.000
+    hub partial_orth  20     glasso 0.000     cv    20  28.300 0.274 0.025 0.295  0.023 -0.147         -0.198    0.000     0.050
+    hub partial_orth  20         ns 0.000    bic    20 402.500 0.607 0.512 0.100  0.003    NaN            NaN    0.000     0.000
+    hub partial_orth  20         ns 0.000     cv    20  16.900 0.126 0.017 0.147  0.023    NaN            NaN    0.000     0.250
+    hub partial_orth  20 reweighted 0.001    bic    20 174.950 0.458 0.213 0.173  0.014  0.456          1.021    0.350     0.000
+    hub partial_orth  20 reweighted 0.001     cv    20   1.250 0.022 0.001 0.040  0.013 -0.168          0.047    0.000     0.300
+    hub partial_orth  20 reweighted 0.010    bic    20 251.100 0.539 0.311 0.137  0.005  1.173          2.131    0.800     0.000
+    hub partial_orth  20 reweighted 0.010     cv    20   1.000 0.021 0.000 0.037  0.016 -0.169          0.070    0.000     0.350
+    hub partial_orth 100     glasso 0.000    bic    20  31.050 0.503 0.017 0.543  0.010 -0.109         -0.139    0.000     0.000
+    hub partial_orth 100     glasso 0.000     cv    20  55.650 0.556 0.048 0.442  0.011 -0.095         -0.113    0.000     0.000
+    hub partial_orth 100         ns 0.000    bic    20  46.550 0.481 0.039 0.425  0.011    NaN            NaN    0.000     0.000
+    hub partial_orth 100         ns 0.000     cv    20  65.000 0.515 0.062 0.375  0.011    NaN            NaN    0.000     0.000
+    hub partial_orth 100 reweighted 0.001    bic    20  29.050 0.481 0.016 0.537  0.014 -0.035          0.016    0.000     0.000
+    hub partial_orth 100 reweighted 0.001     cv    20  11.700 0.307 0.001 0.461  0.013 -0.084         -0.029    0.000     0.000
+    hub partial_orth 100 reweighted 0.010    bic    20  31.550 0.496 0.018 0.535  0.016 -0.035          0.012    0.000     0.000
+    hub partial_orth 100 reweighted 0.010     cv    20  13.100 0.333 0.001 0.486  0.014 -0.080         -0.033    0.000     0.000
+    hub partial_orth 400     glasso 0.000    bic    20  29.650 0.624 0.010 0.685  0.008 -0.082         -0.098    0.000     0.000
+    hub partial_orth 400     glasso 0.000     cv    20  84.050 0.736 0.077 0.449  0.012 -0.056         -0.061    0.000     0.000
+    hub partial_orth 400         ns 0.000    bic    20  38.600 0.661 0.020 0.640  0.009    NaN            NaN    0.000     0.000
+    hub partial_orth 400         ns 0.000     cv    20 102.950 0.747 0.102 0.400  0.018    NaN            NaN    0.000     0.000
+    hub partial_orth 400 reweighted 0.001    bic    20  31.600 0.644 0.011 0.692  0.011 -0.019         -0.001    0.000     0.000
+    hub partial_orth 400 reweighted 0.001     cv    20  22.400 0.585 0.002 0.721  0.006 -0.032         -0.013    0.000     0.000
+    hub partial_orth 400 reweighted 0.010    bic    20  30.700 0.639 0.010 0.695  0.011 -0.021         -0.004    0.000     0.000
+    hub partial_orth 400 reweighted 0.010     cv    20  23.300 0.590 0.003 0.716  0.009 -0.033         -0.014    0.000     0.000 
+
+PATH QUALITY (best F1 on the path; TPR at FPR = 0.05)
+ network     q_method   N estimator  best_f1  tpr_at_fpr  n_tpr
+     er    dominance  20    glasso    0.308       0.241     20
+     er    dominance  20        ns    0.303       0.239     20
+     er    dominance 100    glasso    0.596       0.590     20
+     er    dominance 100        ns    0.627       0.610     20
+     er    dominance 400    glasso    0.782       0.804     20
+     er    dominance 400        ns    0.811       0.817     20
+     er partial_orth  20    glasso    0.253       0.182     20
+     er partial_orth  20        ns    0.238       0.164     20
+     er partial_orth 100    glasso    0.443       0.407     20
+     er partial_orth 100        ns    0.455       0.417     20
+     er partial_orth 400    glasso    0.638       0.630     20
+     er partial_orth 400        ns    0.659       0.642     20
+    hub    dominance  20    glasso    0.427       0.462     20
+    hub    dominance  20        ns    0.295       0.318     20
+    hub    dominance 100    glasso    0.721       0.756     20
+    hub    dominance 100        ns    0.678       0.692     20
+    hub    dominance 400    glasso    0.851       0.876     20
+    hub    dominance 400        ns    0.830       0.857     20
+    hub partial_orth  20    glasso    0.328       0.330     20
+    hub partial_orth  20        ns    0.213       0.217     20
+    hub partial_orth 100    glasso    0.578       0.563     20
+    hub partial_orth 100        ns    0.512       0.502     20
+    hub partial_orth 400    glasso    0.711       0.716     20
+    hub partial_orth 400        ns    0.711       0.710     20 
+
+SOLVER FLAGS
+   N  rw_fits  rw_budget  rw_mm_cap  rw_admm_nonconv  rw_f_inc_rel  rw_refit_failed  glasso_admm_nonconv  glasso_refit_failed  glasso_fits  ns_lasso_warn_max
+ 20     1840          0          5               10             0               83                    0                  644         1600                  2
+100     2000          0          3                0             0                0                    0                    0         1600                  0
+400     2000          0          7                0             0                0                    0                    0         1600                  0
+wrote /Users/jash/Financial_networks_project/sc663/course/results/a_paired.csv (24 rows)
+wrote /Users/jash/Financial_networks_project/sc663/course/results/a_errors.csv (480 rows)
+wrote /Users/jash/Financial_networks_project/sc663/course/results/a_strength.csv (1440 rows)
+PAIRED F1 DIFFERENCES, glasso minus NS
+ network     q_method   N  glasso_minus_ns   std  count    se  glasso_wins  ns_wins      measure
+     er    dominance  20            0.005 0.027     20 0.006           14        6 best_on_path
+     er    dominance 100           -0.031 0.019     20 0.004            1       19 best_on_path
+     er    dominance 400           -0.029 0.021     20 0.005            2       18 best_on_path
+     er partial_orth  20            0.015 0.024     20 0.005           17        3 best_on_path
+     er partial_orth 100           -0.012 0.020     20 0.004            7       13 best_on_path
+     er partial_orth 400           -0.022 0.028     20 0.006            5       14 best_on_path
+    hub    dominance  20            0.132 0.048     20 0.011           20        0 best_on_path
+    hub    dominance 100            0.043 0.029     20 0.007           19        1 best_on_path
+    hub    dominance 400            0.021 0.025     20 0.006           14        3 best_on_path
+    hub partial_orth  20            0.114 0.046     20 0.010           20        0 best_on_path
+    hub partial_orth 100            0.066 0.023     20 0.005           20        0 best_on_path
+    hub partial_orth 400           -0.000 0.029     20 0.007           12        7 best_on_path
+     er    dominance  20            0.086 0.050     20 0.011           20        0          bic
+     er    dominance 100           -0.017 0.032     20 0.007            6       14          bic
+     er    dominance 400           -0.019 0.030     20 0.007            4       16          bic
+     er partial_orth  20            0.035 0.036     20 0.008           18        2          bic
+     er partial_orth 100           -0.007 0.027     20 0.006            9       11          bic
+     er partial_orth 400           -0.016 0.030     20 0.007            7       13          bic
+    hub    dominance  20            0.217 0.086     20 0.019           20        0          bic
+    hub    dominance 100            0.124 0.068     20 0.015           20        0          bic
+    hub    dominance 400            0.064 0.039     20 0.009           19        1          bic
+    hub partial_orth  20            0.142 0.051     20 0.011           20        0          bic
+    hub partial_orth 100            0.118 0.069     20 0.015           19        1          bic
+    hub partial_orth 400            0.045 0.042     20 0.009           17        3          bic 
+
+ERRORS AT THE PATH POINT WITH EDGE COUNT CLOSEST TO THE TRUTH
+                                     edges   tpr     fp  fp_two_hop_share  two_hop_pairs_share
+network q_method     N   estimator                                                           
+er      dominance    20  glasso    71.350 0.295 49.550             0.344                0.263
+                         ns        73.700 0.287 52.450             0.296                0.263
+                     100 glasso    74.400 0.576 31.750             0.407                0.263
+                         ns        72.750 0.592 28.950             0.368                0.263
+                     400 glasso    72.150 0.754 16.350             0.624                0.263
+                         ns        71.750 0.778 14.200             0.406                0.263
+        partial_orth 20  glasso    72.600 0.230 55.550             0.294                0.263
+                         ns        74.950 0.218 58.800             0.267                0.263
+                     100 glasso    70.450 0.422 39.200             0.372                0.263
+                         ns        68.900 0.425 37.450             0.321                0.263
+                     400 glasso    75.700 0.618 30.000             0.426                0.263
+                         ns        75.400 0.626 29.050             0.304                0.263
+hub     dominance    20  glasso    34.050 0.385 20.200             0.186                0.194
+                         ns        35.750 0.281 25.650             0.319                0.194
+                     100 glasso    34.650 0.675 10.350             0.288                0.194
+                         ns        35.700 0.622 13.300             0.437                0.194
+                     400 glasso    35.700 0.812  6.450             0.464                0.194
+                         ns        34.750 0.792  6.250             0.693                0.194
+        partial_orth 20  glasso    34.150 0.299 23.400             0.192                0.194
+                         ns        33.050 0.186 26.350             0.242                0.194
+                     100 glasso    35.100 0.519 16.400             0.227                0.194
+                         ns        34.350 0.450 18.150             0.343                0.194
+                     400 glasso    35.000 0.647 11.700             0.350                0.194
+                         ns        35.250 0.646 12.000             0.431                0.194
 exit=0

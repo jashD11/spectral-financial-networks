@@ -1,5 +1,7 @@
 """Parts A and C2 on simulated data: one job per (network, Q method, N, seed).
 
+One Q per (network, Q method), drawn with Q_SEED; `seed` only sets the data.
+
 Each dataset is written to results/a_parts/ as soon as it finishes; --resume runs only
 the missing ones. A dataset that exceeds --limit seconds is abandoned and recorded.
 
@@ -24,6 +26,7 @@ import metrics as mt
 from common import RESULTS, edges_of, pmap, write_csv
 
 P = 40
+Q_SEED = 0          # handout v2: Q is fixed per setting; only the data change across runs
 NS = (20, 100, 400)
 SEEDS = range(20)
 EPSS = (1e-3, 1e-2)
@@ -182,7 +185,7 @@ def job(arg):
     signal.signal(signal.SIGALRM, _alarm)
     signal.alarm(limit)
     try:
-        A, Q0, rec = g.matched_precision(net, method, seed, P)
+        A, Q0, rec = g.matched_precision(net, method, Q_SEED, P)
         X, S = g.sample(Q0, N, seed)
         iu = edges_of(P)
         true = A[iu]
