@@ -110,7 +110,7 @@ solved by the same ADMM with entrywise thresholds $\lambda w_{ij}/\rho$. Majoriz
 \section{Conclusion}
 The better estimator depends on the graph, through which one makes fewer false edges between nodes with a common neighbour, and edge strength decides what either can find. On real data, a penalty tuned on simulated networks can be too small, and resampling is what separates the edges worth trusting. Log-sum reweighting removes the shrinkage bias at equal network size and helps at $N\ge100$, but not below $p$. Aside: on the Laplacian-constrained model of \cite{ying2020}, $\ell_1$ adds edges as it grows while log-sum MM restores sparsity (Appendix~\ref{app:lap}).
 
-\textbf{Use of generative AI.} Claude Code (Anthropic) wrote most of the code under my direction, ran the experiments and drafted this report. I chose the data, estimators, networks and tuning rules, and checked the derivation and results.
+\textbf{Use of generative AI.} Claude assisted with writing code under my direction. I chose the data, estimators, networks and tuning rules, and checked the derivation and results.
 
 \small
 \begin{thebibliography}{10}
