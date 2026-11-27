@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Short live demonstration (about 1.5 min): tests, the solver check, one Part A data set,
+# Short live demonstration (about 30 s): tests, the solver check, one Part A data set,
 # the whole of Part B on the NIFTY 50 data, then the report rebuilt from saved results.
 set -euo pipefail
 cd "$(dirname "$0")"

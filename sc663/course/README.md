@@ -7,7 +7,7 @@ This folder runs on its own. It imports nothing from the rest of the repository.
 ## Running it
 
 ```bash
-./demo.sh        # about 1.5 min: tests, solver check, one Part A data set, all of Part B, rebuild the PDF
+./demo.sh        # about 30 s: tests, solver check, one Part A data set, all of Part B, rebuild the PDF
 ./run_all.sh     # about 70 min: every result from scratch, then the PDF
 ./build_pdf.sh   # about 10 s: compile report/report.tex only
 python demo_one.py hub partial_orth 20 3   # one data set of any Part A setting (after `source env.sh`)
