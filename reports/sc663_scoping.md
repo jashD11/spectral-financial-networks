@@ -1,6 +1,6 @@
 # SC663 scoping: Phase 1 audit
 
-Audited 9 November 2026, branch `proposal/part2`, commit `c829324`. Phase 1 changed nothing in the repo except adding this file. Phase 2 (pilot) has not been started.
+Audited 9 November 2026, branch `proposal/part2`, commit `f53b033`. Phase 1 changed nothing in the repo except adding this file. Phase 2 (pilot) has not been started.
 
 **Source tags.** `file:line` or a function name means the value is in the repo. **[now]** means measured during this audit. **Not found** means I searched and it is not in the repo.
 

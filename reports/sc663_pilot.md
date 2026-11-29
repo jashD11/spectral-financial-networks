@@ -1,6 +1,6 @@
 # SC663 pilot 2: does l1 sparsify the Laplacian-constrained learner, and does log-sum reweighting fix it?
 
-Branch `sc663/pilot2`, created from `proposal/part2` (c829324). All new code is in `sc663/`. No file that existed before this pilot was changed. The work is committed on this branch only, and is not merged or pushed. Date of runs: 2026-11-10.
+Branch `sc663/pilot2`, created from `proposal/part2` (f53b033). All new code is in `sc663/`. No file that existed before this pilot was changed. The work is committed on this branch only, and is not merged or pushed. Date of runs: 2026-11-10.
 
 **How numbers are tagged.** `[now: tX]` means computed in this pilot and printed in `sc663/results/tables/tX.md`, built from the CSV files named beside each table. `[now: file]` names a results file directly. `[scoping]` is `reports/sc663_scoping.md`. `[Ying]` is Ying, Cardoso, Palomar, arXiv 2006.14925. `[COURSE]` is `sc663_project_AUT2026.pdf`. Tables carry their tag in the line above them, and it covers every number in the table.
 

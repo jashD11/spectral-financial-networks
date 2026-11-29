@@ -78,7 +78,7 @@ Explicit market removal recovers the sectors in every one of these runs. The swi
 
 ## Current state and possible next steps
 
-Branch `proposal/part2` is pushed (latest commit c829324) and not merged to main. Which direction to take is the professor's call. Two seem worthwhile:
+Branch `proposal/part2` is pushed (latest commit f53b033) and not merged to main. Which direction to take is the professor's call. Two seem worthwhile:
 
 - **Part III,** once a repair of its objective is chosen. It would also need a Python port of SGL. Any gain would probably have to come from letting degrees differ.
 - **Part II on harder data.** A universe where betas vary within sectors could test whether the simulated switch happens in practice, using ‖ΔL‖₂/gap as the diagnostic.
