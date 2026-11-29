@@ -35,7 +35,7 @@ from fig2_init_check import cache_path  # noqa: E402
 from degree_sweep import RHOS, cache_path as rho_cache  # noqa: E402
 
 P1_CACHE = os.path.join(HERE, "cache_problem1_L.npy")
-OLD_REV = "427eea9"   # main before the Fig 2 repair: 1,005-day data, uniform start
+OLD_REV = "f7e5c49"   # main before the Fig 2 repair: 1,005-day data, uniform start
 
 
 def rule(title):
